@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Raja Thekedar</title>
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23111111%22/%3E%3Cpath%20d%3D%22M14%2050%20L27%2026%20L40%2038%20L50%2018%20L60%2038%20L73%2026%20L86%2050%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3Cline%20x1%3D%2224%22%20y1%3D%2258%22%20x2%3D%2276%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%2258%22%20x2%3D%2224%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23111111%22/%3E%3Cpath%20d%3D%22M14%2050%20L27%2026%20L40%2038%20L50%2018%20L60%2038%20L73%2026%20L86%2050%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3Cline%20x1%3D%2224%22%20y1%3D%2258%22%20x2%3D%2276%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%2258%22%20x2%3D%2224%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#efefef;--cd:#fff;--tx:#111111;--mu:#666666;--bd:#dcdcdc;--p:#111111;--gold:#ef4444;--g:#16a34a;--r:#c62828;--o:#b91c1c;--t:#2e2e2e;box-sizing:border-box}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.4 system-ui,Segoe UI,Roboto,sans-serif;font-weight:700;padding:0 0 40px}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#111111,#333333);color:#fff;padding:calc(12px + env(safe-area-inset-top,0px)) 14px 12px;font-size:18px;font-weight:800;border-bottom:3px solid var(--gold)}
+header span{flex:1}header button{background:rgba(255,255,255,.14);color:var(--gold);font-size:24px;line-height:1;padding:8px 14px;margin:0;border-radius:12px}
+main{padding:12px calc(12px + env(safe-area-inset-right,0px)) 12px calc(12px + env(safe-area-inset-left,0px));max-width:1000px;margin:auto}
+h2{margin:6px 0 10px;font-size:24px;font-weight:800}h3{margin:12px 0 6px;font-size:19px;font-weight:800}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.st{border-radius:16px;padding:14px;color:#fff;font-size:15px;font-weight:800;background:#222222;box-shadow:0 4px 12px rgba(0,0,0,.2);border-bottom:4px solid var(--gold)}.st b{display:block;font-size:26px;font-weight:900;margin-top:4px}
+input,select,textarea{background:#fff;color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:12px;font:inherit;font-size:17px;width:100%;margin:3px 0}
+input:focus,select:focus{outline:2px solid var(--gold)}
+label{font-size:14px;color:var(--mu);font-weight:800}
+button{border:0;border-radius:12px;padding:12px 16px;color:#fff;font:inherit;font-size:16px;font-weight:800;background:var(--p);margin:3px;min-height:46px}
+button:active{transform:scale(.97)}
+.g{background:var(--gold);color:#111111}.r{background:var(--r)}.o{background:#7f1d1d}.t{background:var(--t)}.x{background:#737373}
+.big{width:100%;padding:16px;font-size:19px;border-radius:16px;margin:6px 0;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--bd);padding:8px 6px;text-align:left;white-space:nowrap}th{background:#111111;color:#fff;font-weight:800}tr:nth-child(even) td{background:#f7f7f7}
+nav{position:fixed;top:0;bottom:0;left:0;width:80%;max-width:290px;background:#111111;display:flex;flex-direction:column;overflow-y:auto;padding:calc(14px + env(safe-area-inset-top,0px)) 12px 14px;transform:translateX(-105%);transition:transform .25s;z-index:20;box-shadow:6px 0 24px rgba(0,0,0,.35)}
+nav.open{transform:none}
+nav button{width:100%;text-align:left;background:transparent;color:#fff;font-size:19px;padding:15px 14px;margin:4px 0;border-radius:14px}
+nav button.on{background:var(--gold);color:#111111}
+.nb{color:var(--gold);border-bottom:2px solid var(--gold);padding:8px 4px 14px;font-size:23px;font-weight:900;margin-bottom:10px}.nb small{display:block;color:#fff;font-size:14px;font-weight:600;opacity:.85;margin-top:3px}
+.row{display:grid;grid-template-columns:2fr 1fr 1.3fr 1fr 1fr auto;gap:4px;align-items:center}
+.kc{border-left:6px solid var(--gold)}.ok{color:var(--g);font-weight:900}.bad{color:var(--r);font-weight:900}
+.chip{display:inline-block;background:var(--bg);border:1px solid var(--bd);border-radius:20px;padding:4px 12px;margin:2px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kb{display:flex;align-items:center;gap:14px;width:100%;margin:0;padding:16px;border-radius:18px;color:#fff;text-align:left;box-shadow:0 5px 14px rgba(0,0,0,.25);font-size:21px;font-weight:900;border-left:6px solid var(--gold)}
+.kb .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--gold);color:#111111;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900}
+.kb small{display:block;font-size:15px;font-weight:600;opacity:.9;margin-top:3px}.kb .ar{margin-left:auto;font-size:28px;color:var(--gold)}
+.kh{background:linear-gradient(135deg,#111111,#333333);color:#fff;border-radius:18px;padding:16px;margin:8px 0 12px;border-bottom:4px solid var(--gold)}.kh .n{font-size:26px;font-weight:900;color:var(--gold)}.kh .m{font-size:16px;opacity:.95;margin-top:4px}
+.lv{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(135deg,#111111,#333333);color:#fff;border-radius:16px;padding:14px 18px;margin:10px 0;font-size:20px;border-bottom:4px solid var(--gold)}.lv b{font-size:36px;font-weight:900;color:var(--gold)}
+.sec{font-size:21px;font-weight:900;margin:20px 0 8px;padding-left:10px;border-left:6px solid var(--gold)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}.tabs button{flex:none;background:#fff;color:var(--tx);border:1px solid var(--bd);font-size:15px}.tabs button.on{background:var(--p);color:var(--gold);border-color:var(--gold)}
+#toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#111111;color:var(--gold);border:1px solid var(--gold);padding:10px 18px;border-radius:20px;display:none;z-index:99}
+#pr{background:#fff;color:#000;padding:14px;border:1px solid #000;border-radius:8px}#pr table th,#pr table td{border:1px solid #888;color:#000;background:#fff}#pr th{background:#e8e8e8}
+@media print{body *{visibility:hidden}#pr,#pr *{visibility:visible}#pr{position:absolute;left:0;top:0;width:100%;border:0}nav,header{display:none}}
+@media(max-width:600px){.row{grid-template-columns:1fr 1fr 1fr}}
+@media(min-width:900px){nav{transform:none;width:260px;box-shadow:none}#mb,#ov{display:none!important}header{margin-left:260px}main{margin:0 20px 0 280px;max-width:none}.np header{margin-left:0}.np main{margin:auto}}
+header .lg{display:flex;align-items:center;gap:10px;flex:1}.nb{display:flex;align-items:center;gap:10px}.nb>div{display:flex;flex-direction:column}
+.l4{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:4px;align-items:center}.l4 input{padding:10px 8px;font-size:16px}
+
+/* ===== Premium Raja Thekedar visual refresh (CSS only) ===== */
+:root{
+ --bg:#f5f5f5;--cd:#ffffff;--tx:#111111;--mu:#737373;--bd:#e2e2e2;
+ --p:#171717;--gold:#ef4444;--g:#15805d;--r:#c43d4b;--o:#b91c1c;--t:#404040;
+ --shadow:0 8px 24px rgba(0,0,0,.07);--soft:0 3px 12px rgba(0,0,0,.05)
+}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 10% 0%,#ececec 0,transparent 38%),var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;font-weight:600;letter-spacing:.05px}
+header{background:linear-gradient(115deg,#0a0a0a 0%,#2b2b2b 65%,#3a3a3a 100%);padding:calc(13px + env(safe-area-inset-top,0px)) 16px 13px;border-bottom:3px solid var(--gold);box-shadow:0 5px 20px rgba(0,0,0,.2);backdrop-filter:blur(14px)}
+header .lg{gap:12px;font-size:19px;letter-spacing:.25px}
+header button{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.10);color:#fca5a5;border-radius:13px;transition:background .18s,transform .18s}
+header button:hover{background:rgba(255,255,255,.2)}
+main{padding:20px max(16px,env(safe-area-inset-right,0px)) 30px max(16px,env(safe-area-inset-left,0px));max-width:1120px}
+h2{font-size:clamp(23px,3vw,29px);letter-spacing:-.6px;margin:7px 0 17px;color:#171717}
+h3{font-size:19px}
+.sec{font-size:19px;margin:24px 0 11px;border-left:4px solid var(--gold);padding:3px 0 3px 12px}
+.card{background:rgba(255,255,255,.96);border:1px solid #e4e4e4;border-radius:19px;padding:17px;margin-bottom:15px;box-shadow:var(--soft);transition:box-shadow .2s,border-color .2s}
+.card:focus-within{border-color:#bdbdbd}
+.grid{gap:12px}
+.st{background:linear-gradient(145deg,#171717,#333333)!important;border:1px solid rgba(255,255,255,.12);border-bottom:3px solid var(--gold);border-radius:17px;padding:16px;box-shadow:0 7px 18px rgba(0,0,0,.13);font-size:14px;letter-spacing:.15px;min-width:0}
+.st b{font-size:clamp(21px,3vw,28px);line-height:1.2;overflow-wrap:anywhere;margin-top:7px}
+input,select,textarea{background:#fcfcfc;color:var(--tx);border:1px solid #d6d6d6;border-radius:12px;padding:12px 13px;font-size:16px;font-weight:600;min-height:47px;transition:border-color .18s,box-shadow .18s,background .18s}
+input:hover,select:hover,textarea:hover{border-color:#b0b0b0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#dc2626;box-shadow:0 0 0 3px rgba(239,68,68,.19);background:#fff}
+label{display:block;margin:8px 0 4px;color:#525252;font-size:13px;font-weight:800;letter-spacing:.2px}
+button{border-radius:12px;padding:11px 15px;min-height:45px;font-size:15px;font-weight:800;letter-spacing:.1px;background:linear-gradient(135deg,#171717,#2b2b2b);box-shadow:0 3px 8px rgba(0,0,0,.10);transition:transform .16s,filter .16s,box-shadow .16s}
+button:hover{filter:brightness(1.08);box-shadow:0 5px 13px rgba(0,0,0,.16)}
+button:active{transform:translateY(1px) scale(.985)}
+button:focus-visible{outline:3px solid rgba(239,68,68,.55);outline-offset:2px}
+button.g{background:linear-gradient(135deg,#f87171,#dc2626);color:#111111;box-shadow:0 4px 10px rgba(185,28,28,.18)}
+button.r{background:linear-gradient(135deg,#c84450,#a92d3c);color:white}
+button.o{background:linear-gradient(135deg,#991b1b,#7f1d1d);color:white}
+button.t{background:linear-gradient(135deg,#525252,#404040);color:white}
+button.x{background:#737373;color:white}
+.big{min-height:52px;padding:14px 17px;font-size:16px;border-radius:15px}
+.kb{border:1px solid rgba(255,255,255,.12);border-left:4px solid var(--gold);border-radius:17px;padding:15px;min-height:83px;box-shadow:0 7px 17px rgba(0,0,0,.15);font-size:18px}
+.kb .av{width:48px;height:48px;font-size:22px;background:linear-gradient(145deg,#fca5a5,#dc2626);box-shadow:inset 0 1px 2px rgba(255,255,255,.6)}
+.kb small{font-size:13px;color:rgba(255,255,255,.78)}
+.kb .ar{font-size:25px}
+.kh{background:linear-gradient(120deg,#111111,#333333);border-radius:19px;border:1px solid rgba(255,255,255,.12);border-bottom:3px solid var(--gold);padding:19px;box-shadow:var(--shadow)}
+.kh .n{font-size:27px;letter-spacing:-.4px}
+.kh .m{font-size:14px;color:#dddddd}
+.lv{background:linear-gradient(120deg,#171717,#3a3a3a);border-radius:17px;border:1px solid rgba(255,255,255,.1);border-bottom:3px solid var(--gold);padding:15px 18px;box-shadow:var(--soft)}
+.lv b{font-size:clamp(25px,4vw,34px)}
+.chip{background:#f2f2f2;border:1px solid #dedede;border-radius:9px;padding:6px 10px;font-size:13px}
+.tabs{gap:8px;padding:4px 2px 9px}
+.tabs button{border-radius:11px;background:#fff;border-color:#dedede}
+.tabs button.on{background:#171717;color:#fca5a5;border-color:#ef4444}
+.w{border:1px solid #e4e4e4;border-radius:13px;background:#fff}
+.w table{font-size:14px}
+table{border-collapse:separate;border-spacing:0;width:100%}
+th{background:#171717;color:#f8f8f8;font-size:13px;letter-spacing:.2px;position:sticky;top:0}
+th,td{padding:11px 10px;border-bottom:1px solid #ebebeb}
+th:first-child{border-top-left-radius:7px}
+th:last-child{border-top-right-radius:7px}
+tr:nth-child(even) td{background:#f7f7f7}
+tr:last-child td{border-bottom:0}
+nav{background:linear-gradient(180deg,#0d0d0d,#1f1f1f);border-right:1px solid rgba(255,255,255,.08);padding:calc(17px + env(safe-area-inset-top,0px)) 13px 18px;box-shadow:8px 0 28px rgba(0,0,0,.22)}
+.nb{color:#fca5a5;border-bottom:1px solid rgba(239,68,68,.5);padding:8px 7px 17px;font-size:21px;letter-spacing:.2px}
+.nb small{font-size:12px}
+nav button{font-size:15px;padding:13px 14px;min-height:48px;border:1px solid transparent;color:#e6e6e6;border-radius:12px;transition:background .18s,border-color .18s}
+nav button:hover{background:rgba(255,255,255,.09)}
+nav button.on{background:linear-gradient(110deg,#f87171,#ef4444);color:#111111;box-shadow:0 5px 13px rgba(0,0,0,.16);border-color:#fca5a5}
+#toast{top:calc(14px + env(safe-area-inset-top,0px));background:#171717;color:#fca5a5;border:1px solid #ef4444;border-radius:13px;padding:12px 18px;box-shadow:0 8px 25px rgba(0,0,0,.2);font-size:14px}
+#pr{border-radius:10px}
+.kc{border-left:4px solid var(--gold)}
+.ok{color:#12805c}.bad{color:#c43d4b}
+@media(max-width:600px){
+ main{padding:15px 12px 26px}
+ .card{padding:14px;border-radius:16px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .st{padding:13px;border-radius:14px;font-size:12px}
+ .st b{font-size:21px}
+ .row{grid-template-columns:1fr 1fr;gap:7px}
+ .l4{grid-template-columns:1fr 1fr;gap:7px}
+ .kb{padding:12px;gap:10px;font-size:16px}
+ .kb .av{width:42px;height:42px}
+ .two{gap:7px}
+ th,td{padding:9px 8px}
+}
+@media(min-width:900px){
+ nav{width:260px;padding-left:15px;padding-right:15px}
+ header{margin-left:260px;padding-left:22px;padding-right:22px}
+ main{margin:0 28px 0 288px;max-width:1200px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* ===== Light / Safaid colour theme (CSS only - no layout, font or size changes) ===== */
+:root{--bg:#f4f7fb;--cd:#ffffff;--tx:#1e293b;--mu:#64748b;--bd:#e2e8f0;--p:#475569;--gold:#2563eb;--g:#15803d;--r:#dc2626;--o:#b45309;--t:#0f766e;--shadow:0 8px 24px rgba(30,41,59,.08);--soft:0 2px 10px rgba(30,41,59,.06)}
+body{background:var(--bg)!important;color:var(--tx)}
+header{background:#ffffff!important;color:#1e293b!important;border-bottom:3px solid #2563eb!important;box-shadow:0 3px 14px rgba(30,41,59,.08)!important;backdrop-filter:none}
+header button{background:#eaf1ff!important;color:#2563eb!important;border:1px solid #cfe0ff!important}
+header button:hover{background:#dbe8ff!important}
+h2{color:#1e293b}
+.card{background:#ffffff!important;border:1px solid #e2e8f0!important;box-shadow:var(--soft)!important}
+.card:focus-within{border-color:#93b4f5!important}
+.w{background:#ffffff!important;border-color:#e2e8f0!important}
+.st{background:#eaf1ff!important;color:#1e293b!important;border:1px solid #d3e2ff!important;border-bottom:3px solid #2563eb!important;box-shadow:var(--soft)!important}
+.st:nth-child(2){background:#fff0f1!important;border-color:#fbd5d9!important;border-bottom-color:#dc2626!important}
+.st:nth-child(3){background:#fff7e6!important;border-color:#fbe3b0!important;border-bottom-color:#d97706!important}
+.st:nth-child(4){background:#e9f8ef!important;border-color:#c4ebd3!important;border-bottom-color:#16a34a!important}
+.st b{color:#0f172a}
+input,select,textarea{background:#ffffff!important;color:#1e293b!important;border:1px solid #cbd5e1!important}
+input:hover,select:hover,textarea:hover{border-color:#94a3b8!important}
+input:focus,select:focus,textarea:focus{border-color:#2563eb!important;box-shadow:0 0 0 3px rgba(37,99,235,.18)!important;background:#fff!important}
+label{color:#475569}
+button{background:#475569!important;color:#fff!important;box-shadow:0 2px 6px rgba(30,41,59,.12)!important}
+button.g{background:#2563eb!important;color:#fff!important}
+button.r{background:#dc2626!important;color:#fff!important}
+button.o{background:#b45309!important;color:#fff!important}
+button.t{background:#0f766e!important;color:#fff!important}
+button.x{background:#94a3b8!important;color:#fff!important}
+button:focus-visible{outline:3px solid rgba(37,99,235,.45)}
+th{background:#e8eefa!important;color:#334155!important}
+th,td{border-bottom:1px solid #e8edf5!important}
+tr:nth-child(even) td{background:#f8fafc!important}
+nav{background:#ffffff!important;border-right:1px solid #e2e8f0!important;box-shadow:6px 0 24px rgba(30,41,59,.10)!important}
+.nb{color:#1d4ed8!important;border-bottom:1px solid #cfe0ff!important}
+.nb small{color:#64748b!important}
+nav button{background:transparent!important;color:#334155!important;box-shadow:none!important;border:1px solid transparent!important}
+nav button:hover{background:#eef3ff!important}
+nav button.on{background:#2563eb!important;color:#ffffff!important;border-color:#2563eb!important;box-shadow:0 4px 12px rgba(37,99,235,.25)!important}
+.kb{background:#ffffff!important;color:#1e293b!important;border:1px solid #e2e8f0!important;border-left:5px solid #2563eb!important;box-shadow:var(--soft)!important}
+.kb .av{background:#2563eb!important;color:#fff!important;box-shadow:none!important}
+.kb small{color:#64748b!important}
+.kb .ar{color:#2563eb!important}
+.kh,.lv,[style*="linear-gradient(135deg,#111111,#333333)"]{background:#eaf1ff!important;color:#1e293b!important;border:1px solid #d3e2ff!important;border-bottom:3px solid #2563eb!important;box-shadow:var(--soft)!important}
+.kh .n,.lv b{color:#1d4ed8!important}
+.kh .m{color:#475569!important}
+.chip{background:#eef2f7!important;border-color:#dbe3ee!important;color:#1e293b}
+.tabs button{background:#ffffff!important;color:#334155!important;border:1px solid #dbe3ee!important;box-shadow:none!important}
+.tabs button.on{background:#2563eb!important;color:#ffffff!important;border-color:#2563eb!important}
+#toast{background:#1e293b!important;color:#ffffff!important;border:1px solid #2563eb!important}
+#lg stop:nth-child(1){stop-color:#93c5fd}#lg stop:nth-child(2){stop-color:#2563eb}#lg stop:nth-child(3){stop-color:#1e3a8a}
+svg path[stroke="#111111"]{stroke:#1e3a8a}
+svg circle[fill="#ef4444"]{fill:#2563eb}
+
+
+@media(max-width:600px){header{gap:6px;padding-left:8px;padding-right:8px}header .lg{min-width:0;gap:6px;font-size:16px}header .lg>span{min-width:0}header button{flex:none;font-size:20px;padding:6px 9px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}.two>*{min-width:0}.two input{padding-left:6px!important;padding-right:4px!important}#pr{padding:6px}#pr table{font-size:10.5px}#pr th,#pr td{padding:5px 2px!important;white-space:normal;overflow-wrap:anywhere;font-size:10.5px}}
+</style></head><body><svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fecaca"/><stop offset="50%" stop-color="#ef4444"/><stop offset="100%" stop-color="#991b1b"/></linearGradient></defs></svg>
+<header><button id="mb" onclick="tm()">&#9776;</button><span class="lg"><span id="hlogo" style="display:flex"></span><span>Raja Thekedar</span></span><button onclick="go('srch')" title="Search">&#128269;</button><button onclick="undo()" title="Undo">&#8630;</button></header>
+<div id="ov" onclick="tm()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:15"></div>
+<div id="toast"></div><main id="m"></main>
+<nav id="nv"></nav>
+<script>
+const LOGO=n=>`<svg viewBox="0 0 100 100" width="${n}" height="${n}" style="flex-shrink:0"><path d="M10 45 L25 20 L40 35 L50 12 L60 35 L75 20 L90 45 Z" fill="url(#lg)" stroke="#111111" stroke-width="2" stroke-linejoin="round"/><circle cx="10" cy="45" r="4" fill="#ef4444"/><circle cx="50" cy="12" r="4.5" fill="#ef4444"/><circle cx="90" cy="45" r="4" fill="#ef4444"/><rect x="47" y="3" width="6" height="8" fill="url(#lg)" rx="1.5"/><line x1="20" y1="52" x2="80" y2="78" stroke="url(#lg)" stroke-width="3.5" stroke-linecap="round"/><line x1="80" y1="52" x2="20" y2="78" stroke="url(#lg)" stroke-width="3.5" stroke-linecap="round"/><circle cx="50" cy="65" r="5" fill="none" stroke="url(#lg)" stroke-width="2"/></svg>`;
+const K='raja_thekedar_v1';let db,page='dash',NK=false,kid=null,HF='',HT='',Q='';
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const $=i=>document.getElementById(i);
+const e=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dstr=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const today=()=>dstr(new Date());
+const Rs=n=>'Rs '+(Math.round(n*100)/100).toLocaleString('en-IN');
+function def(){return{rate:14,karigars:[],silai:['Gujri','Ice Cream Side','Sheeton mein Ice Cream','Gala','Badiyam'].map(n=>({id:uid(),name:n,rate:null})),sizes:['XS','S','M','L','XL','XXL'],colors:['Kala','Safaid','Surkh','Neela','Sabz','Grey','Navy'],samples:[],smp:[],works:[],money:[],cash:[],weeks:[]}}
+/* ===== IndexedDB storage layer (offline, auto-save, migration from localStorage) ===== */
+const IDB={db:null,ok:false,name:'RajaThekedarDB',store:'kv'};
+let META={},PEND=null,BUSY=false,SAVEFAIL=false,OKT=null;
+function idbOpen(){return new Promise((res,rej)=>{if(!window.indexedDB)return rej(new Error('IndexedDB nahi hai'));let q;try{q=indexedDB.open(IDB.name,1)}catch(x){return rej(x)}q.onupgradeneeded=()=>{if(!q.result.objectStoreNames.contains(IDB.store))q.result.createObjectStore(IDB.store)};q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error||new Error('IndexedDB error'));q.onblocked=()=>rej(new Error('IndexedDB blocked'))})}
+function idbGet(k){return new Promise((res,rej)=>{const t=IDB.db.transaction(IDB.store,'readonly').objectStore(IDB.store).get(k);t.onsuccess=()=>res(t.result);t.onerror=()=>rej(t.error)})}
+function idbPut(pairs){return new Promise((res,rej)=>{const tx=IDB.db.transaction(IDB.store,'readwrite');const s=tx.objectStore(IDB.store);pairs.forEach(p=>s.put(p[1],p[0]));tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error||new Error('Write abort'))})}
+function saveMeta(){if(!IDB.ok)return Promise.resolve();return idbPut([['meta',META]]).catch(()=>{})}
+function persist(j){PEND=j;if(!BUSY)pump()}
+async function pump(){BUSY=true;while(PEND!==null){const j=PEND;PEND=null;try{if(IDB.ok){META.savedAt=Date.now();await idbPut([['db',j],['meta',META]])}else{localStorage.setItem(K,j)}SAVEFAIL=false;saveOk()}catch(x){SAVEFAIL=true;toast('Save nahi hua! Backup download karein.')}}BUSY=false}
+function saveOk(){clearTimeout(OKT);OKT=setTimeout(()=>{const t=$('toast');if(t&&t.style.display!=='block')toast('\u2713 Data save ho gaya')},350)}
+function fixDb(){if(!db||!db.works)db=def();if(!db.smp)db.smp=[];if(!db.samples)db.samples=[];if(!db.cash)db.cash=[];if(db.money)db.money.forEach(m=>{if(m.cut===undefined)m.cut=true});if(!db.weeks)db.weeks=[]}
+function two(n){return String(n).padStart(2,'0')}
+function stamp(d){d=new Date(d);let h=d.getHours();const ap=h>=12?'PM':'AM';h=h%12||12;return two(d.getDate())+'-'+two(d.getMonth()+1)+'-'+d.getFullYear()+' '+h+':'+two(d.getMinutes())+' '+ap}
+async function boot(){
+let raw=null,migrated=false,corrupt=false;
+try{
+IDB.db=await idbOpen();IDB.ok=true;
+META=(await idbGet('meta'))||{};
+raw=await idbGet('db');if(raw===undefined)raw=null;
+if(raw===null){
+let old=null;try{old=localStorage.getItem(K)}catch(x){}
+if(old){
+let p=null;try{p=JSON.parse(old)}catch(x){}
+if(p&&p.works){
+META.migratedAt=Date.now();META.migratedFrom='localStorage';
+await idbPut([['db',old],['meta',META]]);
+const chk=await idbGet('db');
+if(chk!==old)throw new Error('Migration verify fail');
+raw=old;migrated=true}}}
+}catch(x){
+IDB.ok=false;
+if(raw===null){try{raw=localStorage.getItem(K)}catch(y){}}
+setTimeout(()=>toast('Warning: IndexedDB nahi chala. Purana storage use ho raha hai. Backup lete rahein.'),400)}
+db=null;
+if(raw){try{db=JSON.parse(raw)}catch(x){corrupt=true;if(IDB.ok){try{await idbPut([['corrupt_'+Date.now(),raw]])}catch(y){}}}}
+fixDb();LAST=JSON.stringify(db);
+if(IDB.ok&&raw===null){try{await idbPut([['db',LAST],['meta',META]])}catch(x){}}
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(x){}
+draw();
+if(migrated)setTimeout(()=>toast('Purana data IndexedDB mein muntaqil ho gaya \u2713'),500);
+else if(corrupt)setTimeout(()=>toast('Data kharab tha, asal copy mehfooz hai. Backup Restore karein.'),500);
+}
+function bkInfo(){return`<div style="margin-top:10px;font-size:15px;line-height:1.6"><b>Aakhri Backup:</b> ${META.lastBackup?e(stamp(META.lastBackup)):'Abhi tak nahi liya'}<br><b>Aakhri Save:</b> ${META.savedAt?e(stamp(META.savedAt)):'-'}<br><b>Storage:</b> ${IDB.ok?'IndexedDB (auto-save)':'Purana (localStorage)'}</div>`}
+window.addEventListener('pagehide',()=>{if(PEND!==null&&!BUSY)pump()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&PEND!==null&&!BUSY)pump()});
+function save(){try{const j=JSON.stringify(db);if(j!==LAST){if(LAST){UN.push(LAST);if(UN.length>15)UN.shift()}LAST=j}persist(j)}catch(x){toast('Save nahi hua! Backup download karein.')}}
+
+function toast(t){const x=$('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',2200)}
+function weekRange(){const d=new Date();const k=(d.getDay()+6)%7;const a=new Date(d);a.setDate(d.getDate()-k);const b=new Date(a);b.setDate(a.getDate()+6);return[dstr(a),dstr(b)]}
+const rateOf=s=>(s&&s.rate!==null&&s.rate!==''&&s.rate!==undefined)?+s.rate:db.rate;
+const inR=(d,f,t)=>(!f||d>=f)&&(!t||d<=t);
+const fx=n=>Math.round((+n||0)*100)/100;
+function tot(k,f,t){const w=db.works.filter(x=>x.kid===k&&!x.wk&&inR(x.date,f,t)),m=db.money.filter(x=>x.kid===k&&!x.wk&&inR(x.date,f,t));
+const pcs=fx(w.reduce((a,x)=>a+x.pcs,0)),wage=fx(w.reduce((a,x)=>a+x.pcs*x.rate,0)),adv=fx(m.filter(x=>x.cut).reduce((a,x)=>a+(+x.amt||0),0)),advAll=fx(m.reduce((a,x)=>a+(+x.amt||0),0));
+return{w,m,pcs,wage,adv,advAll,pend:fx(advAll-adv),baqi:fx(wage-adv)}}
+const kn=id=>(db.karigars.find(k=>k.id===id)||{name:'?'}).name;
+const NAV=[['dash','Dashboard','\u{1F3E0}'],['wks','Save Folder','\u{1F5C2}\uFE0F'],['hisab','Hafta Hisaab','\u{1F9FE}'],['samp','Sample','\u{1F9F5}'],['set','Settings','\u2699\uFE0F']];
+function tm(){const n=$('nv'),o=n.classList.toggle('open');$('ov').style.display=o?'block':'none'}
+function go(p,k){if(p==='wks')FOL=null;page=p;if(k!==undefined)kid=k;draw();window.scrollTo(0,0)}
+
+function gt(){let p=0,w=0,a=0,aa=0;db.karigars.forEach(k=>{const x=tot(k.id);p+=x.pcs;w+=x.wage;a+=x.adv;aa+=x.advAll});const rc=fx(db.cash.reduce((s,x)=>s+(+x.amt||0),0));return{n:db.karigars.length,p:fx(p),w:fx(w),a:fx(a),b:fx(w-a),rc,av:fx(rc-aa)}}
+var SW=null;
+function saveWeek(){const aw=db.works.filter(x=>!x.wk),am=db.money.filter(x=>!x.wk&&x.cut);if(!aw.length&&!am.length)return toast('Save karne ke liye koi naya kaam nahi hai');if(!confirm('Is hafte ka poora kaam (Kul Darjan, Mazdoori, Advance) save ho jayega aur dashboard naye hafte ke liye khali ho jayega. Pakka?'))return;const id=uid();const ds=[...aw,...am].map(x=>String(x.date||'')).filter(Boolean).sort();db.weeks.push({id,at:today(),from:ds[0]||today(),to:ds[ds.length-1]||today()});aw.forEach(x=>x.wk=id);am.forEach(x=>x.wk=id);save();toast('Hafta save ho gaya');FOL=null;go('wks')}
+function wkRows(id){return db.karigars.map(k=>{const w=db.works.filter(x=>x.kid===k.id&&x.wk===id),m=db.money.filter(x=>x.kid===k.id&&x.wk===id);const pcs=fx(w.reduce((a,x)=>a+x.pcs,0)),wage=fx(w.reduce((a,x)=>a+x.pcs*x.rate,0)),adv=fx(m.reduce((a,x)=>a+(+x.amt||0),0));return{k,pcs,wage,adv,baqi:fx(wage-adv)}}).filter(r=>r.pcs||r.wage||r.adv)}
+function undoWeek(id){if(!confirm('Ye hafta wapas dashboard par aa jayega (naye kaam ke saath mil jayega). Pakka?'))return;db.works.forEach(x=>{if(x.wk===id)delete x.wk});db.money.forEach(x=>{if(x.wk===id)delete x.wk});db.weeks=db.weeks.filter(x=>x.id!==id);SW=null;save();toast('Hafta wapas aa gaya');draw()}
+function addC(){const a=+$('cam').value;if(!a||a<=0)return toast('Rakam likhein');db.cash.push({id:uid(),date:$('cdt').value||today(),amt:a,note:$('cnt').value.trim()});save();toast('Raqam save ho gayi');draw()}
+function delC(id){if(confirm('Ye raqam delete karein?')){db.cash=db.cash.filter(x=>x.id!==id);save();draw()}}
+
+function delK(id){if(!confirm('Is karigar ka poora record (kaam, advance, ada) delete ho jayega. Pakka?'))return;db.karigars=db.karigars.filter(x=>x.id!==id);db.works=db.works.filter(x=>x.kid!==id);db.money=db.money.filter(x=>x.kid!==id);save();draw()}
+
+const lsig=L=>L?JSON.stringify(L.map(o=>[o.c,o.z,o.left])):'';
+function curL(){const w=$('wn');return w?itLines(w.value):null}
+function rowCtl(L){return''}
+function rowH(){const s=db.silai[0];return`<div class="row" style="grid-template-columns:1fr 1fr auto"><select class="sl" style="grid-column:1/-1" onchange="rt(this)">${db.silai.map(s=>`<option value="${s.id}">${e(s.name)}</option>`).join('')}</select><input class="pc" type="number" step="any" inputmode="decimal" placeholder="Darjan" oninput="live()"><input class="rt" type="number" step="any" value="${rateOf(s)}" title="Rate" placeholder="Rate" oninput="live()"><button class="r" onclick="this.parentNode.remove();live()">X</button></div>`}
+function wItems(){const c=($('wc')?$('wc').value:'').trim();const zs=[...document.querySelectorAll('#nkaam .wz')].map(x=>x.value.trim()).filter(Boolean);const out=[];document.querySelectorAll('#rows .row').forEach(r=>{const pcs=+r.querySelector('.pc').value||0;if(!(pcs>0))return;const sl=r.querySelector('.sl').value,rate=+r.querySelector('.rt').value||0;if(!zs.length){out.push({sl,size:'',color:c,pcs,rate});return}const U=Math.round(pcs*2),n=zs.length,base=Math.floor(U/n),rem=U%n;zs.forEach((z,k)=>{const v=(base+(k<rem?1:0))/2;if(v>0)out.push({sl,size:z,color:c,pcs:v,rate})})});return out}
+const lIdx=(L,x)=>L.findIndex(o=>String(o.c||'').toLowerCase()===String(x.color||'').toLowerCase()&&String(o.z||'').toLowerCase()===String(x.size||'').toLowerCase());
+function syncRows(){}
+function onItem(){syncRows();live()}
+function rt(el){const s=db.silai.find(x=>x.id===el.value);el.parentNode.querySelector('.rt').value=rateOf(s);live()}
+function addRow(){$('rows').insertAdjacentHTML('beforeend',rowH())}
+function live(){if(!$('live'))return;let a=0,p=0;document.querySelectorAll('#rows .row').forEach(r=>{const c=+r.querySelector('.pc').value||0;p+=c;a+=c*(+r.querySelector('.rt').value||0)});$('live').innerHTML=`<div class="lv"><span>Kul Darjan<br><b>${fx(p)}</b></span><span style="text-align:right">Kul Rakam<br><b>${Rs(a)}</b></span></div>`;if($('stkbox'))$('stkbox').innerHTML=stockLine(fx(p))}
+function vKhata(){const k=db.karigars.find(x=>x.id===kid);if(!k){page='dash';return vDash2()}const t=tot(k.id);
+return`<button class="x" onclick="go('dash')">&larr; Dashboard</button><div class="kh"><div class="n">${e(k.name)}</div><div class="m">Mobile: ${e(k.mobile||'-')} | Shuru: ${e(k.start||'-')}</div><div style="margin-top:8px"><button class="o" onclick="editK('${k.id}')">Tarmeem</button><button class="r" onclick="delK('${k.id}')">Delete</button></div></div>
+<button class="g big" onclick="const f=document.getElementById('nkaam');f.scrollIntoView({behavior:'smooth'});document.getElementById('wn').focus()">+ Naya Kaam Likhein</button>
+<div class="grid"><div class="st" style="background:#2e2e2e">Kul Darjan<b>${t.pcs}</b></div><div class="st" style="background:#991b1b">Kul Mazdoori<b>${Rs(t.wage)}</b></div><div class="st" style="background:#7f1d1d">Advance (kata hua)<b>${Rs(t.adv)}</b>${t.pend>0?`<small style="font-weight:700">Abhi nahi kata: ${Rs(t.pend)}</small>`:''}</div><div class="st" style="background:#dc2626">Baqi Rakam<b>${Rs(t.baqi)}</b></div></div>
+<div class="card" id="nkaam" style="margin-top:12px"><b style="font-size:19px">Naya kaam likhein</b><div class="two"><div><label>Tarikh</label><input id="wd" type="date" value="${today()}"></div><div><label>Item number</label><input id="wn" oninput="onItem()"></div></div>
+<div id="stkbox"></div>
+<div class="sgwrap" style="margin-top:6px"><label>Rang (ek hi Rang)</label><input id="wc" data-sg="c" data-w="1" placeholder="Rang likhein ya chunein" autocomplete="off" oninput="live()"></div>
+<div class="sgwrap"><label>Size (jitne chahein)</label><div id="wzg" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><input class="wz" data-sg="z" data-w="1" placeholder="Size 1" autocomplete="off" oninput="live()"><input class="wz" data-sg="z" data-w="1" placeholder="Size 2" autocomplete="off" oninput="live()"><input class="wz" data-sg="z" data-w="1" placeholder="Size 3" autocomplete="off" oninput="live()"></div><button class="t" style="margin:6px 0 0;min-height:40px" onclick="addWz()">+ Size</button></div>
+<div id="live"></div><div id="rows">${rowH()}</div><button class="t" onclick="addRow()">+ Aur silai</button><button class="g" onclick="saveW()">Kaam Save Karein</button></div>
+${workList(kid)}
+<div class="card"><b style="font-size:19px">Advance</b><div class="two"><div><label>Tarikh</label><input id="md" type="date" value="${today()}"></div><div><label>Advance ki Rakam</label><input id="ma" type="number" step="any" inputmode="decimal"></div></div><button class="g big" onclick="addM()">Save Advance</button>${advList(kid)}</div>
+<div class="card"><button onclick="parchiOpen('${k.id}','','')">Poori Parchi</button></div>`}
+function saveW(){const d=$('wd').value;const itn=$('wn').value.trim(),stk=stockOf(itn),L=itLines(itn);const it=wItems();
+if(!it.length)return toast('Darjan likhein');
+if(L){const C=cLines(itn);if(C){const need={};for(const x of it){const i=cIdx(C,x.color);if(i<0){alert('Item '+itn+': Rang ('+(x.color||'-')+') sample mein nahi hai. Sample wala Rang chunein.');return}need[i]=fx((need[i]||0)+x.pcs)}
+for(const i in need){const o=C[i];if(need[i]>o.left){alert('Item '+itn+' ('+(o.c||'-')+'): sample mein is Rang ke '+o.tot+' darjan hain, '+o.given+' pehle de chuke hain. Ab sirf '+o.left+' darjan bache hain, aap '+need[i]+' nahi de sakte.');return}}
+if(C.length===1)it.forEach(x=>{if(!x.color)x.color=C[0].c})}}
+if(stk&&!L){const add=fx(it.reduce((t,x)=>t+x.pcs,0));if(add>stk.left){alert('Item '+itn+': sample mein sirf '+stk.tot+' darjan aaye, '+stk.given+' pehle de chuke hain. Ab sirf '+stk.left+' darjan bache hain, aap '+add+' nahi de sakte.');return}}
+if(!L){const cn=cntOf(itn);if(cn){const u=cntUse(cn);if(u.oc){alert('Item '+itn+': sample mein sirf '+cn.c+' Rang hain, aap '+u.nc+' Rang de rahe hain. Itne Rang nahi de sakte.');return}if(u.oz){alert('Item '+itn+': sample mein sirf '+cn.z+' Size hain, aap '+u.nz+' Size de rahe hain. Itne Size nahi de sakte.');return}}}
+it.forEach(x=>{const sl=db.silai.find(y=>y.id===x.sl);db.works.push({id:uid(),kid,date:d,item:'',itemNo:itn,silai:sl?sl.name:'',size:x.size,color:x.color,pcs:x.pcs,rate:x.rate})});
+save();toast(it.length+' kaam save ho gaye');draw()}
+function workList(k){const L=db.works.filter(x=>x.kid===k&&!x.wk).sort((a,b)=>String(b.date).localeCompare(String(a.date)));if(!L.length)return'';return'<div class="card"><b style="font-size:19px">Likha hua kaam</b>'+L.map(w=>`<div style="border-top:1px solid var(--bd);padding:8px 0;margin-top:6px">${e(w.date)} | Item ${e(w.itemNo||w.item||'-')} | ${e(w.silai)}<br>${e(w.color||'-')} / ${e(w.size||'-')} | <b>${w.pcs}</b> darjan × ${w.rate} = <b>${Rs(w.pcs*w.rate)}</b><br><button onclick="editW('${w.id}')">Tarmeem</button><button class="r" onclick="delW('${w.id}')">Delete</button></div>`).join('')+'</div>'}
+function editW(id){const w=db.works.find(x=>x.id===id);const p=prompt('Darjan',w.pcs);if(p===null)return;const r=prompt('Rate',w.rate);if(r===null)return;const n=fx(p),rt=Number(r);if(!(Number(p)>0)||r.trim()===''||!(rt>=0))return toast('Sahi number likhein');
+if(n>w.pcs){const add=fx(n-w.pcs),L=cLines(w.itemNo);let left=null;if(L){const i=cIdx(L,w.color);if(i>=0)left=L[i].left}else{const st=stockOf(w.itemNo);if(st)left=st.left}if(left!==null&&add>left){alert('Sample mein sirf '+Math.max(0,left)+' darjan bache hain. Itna nahi barha sakte.');return}}
+w.pcs=n;w.rate=rt;save();draw()}
+function delW(id){if(confirm('Ye kaam delete karein?')){db.works=db.works.filter(x=>x.id!==id);save();draw()}}
+function togM(id){const m=db.money.find(x=>x.id===id);if(!m)return;if(m.cut){m.cut=false;toast('Advance wapas alag ho gaya')}else{m.cut=true;toast('Advance mazdoori se kat gaya')}save();draw()}
+function advList(k){const L=db.money.filter(x=>x.kid===k&&!x.wk).sort((a,b)=>String(b.date).localeCompare(String(a.date)));if(!L.length)return'';return'<div class="w" style="margin-top:10px"><table><tr><th>Tarikh</th><th>Rakam</th><th>Halat</th><th></th></tr>'+L.map(m=>`<tr><td>${e(m.date)}</td><td>${Rs(m.amt)}</td><td>${m.cut?'<span class="ok">Kat gaya</span>':'<span class="bad">Abhi nahi kata</span>'}</td><td><button class="${m.cut?'x':'g'}" onclick="togM(\'${m.id}\')">${m.cut?'Wapas karo':'Mazdoori se kaato'}</button><button class="r" onclick="delM(\'${m.id}\')">X</button></td></tr>`).join('')+'</table></div>'}
+function delM(id){if(confirm('Delete karein?')){db.money=db.money.filter(x=>x.id!==id);save();draw()}}
+
+function shrink(f){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas'),k=Math.min(1,400/i.width);c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.6))};i.onerror=()=>res('');i.src=r.result};r.readAsDataURL(f)})}
+function smList(){const L=[...db.smp].reverse().map(x=>({id:x.id,photo:x.photo,date:x.date,dozen:x.dozen,colors:x.colors,sizes:x.sizes,itemNo:x.itemNo,lines:x.lines}));
+(db.samples||[]).forEach(x=>L.push({id:x.id,photo:x.photo,date:x.orderDate,dozen:x.qty?Math.round(x.qty/12*100)/100:'',colors:(x.colors||[]).length||'',sizes:(x.sizes||[]).length||'',name:x.name,itemNo:x.itemNo||''}));return L}
+function vSamp(){const L=smList();return`<h2>Sample</h2><div class="card"><b style="font-size:19px">Naya Sample</b>
+<label>Item ki tasveer</label><input id="sp" type="file" accept="image/*" onchange="pv(this)"><img id="pvi" style="display:none;width:100%;max-height:260px;object-fit:contain;border-radius:12px;margin:6px 0">
+<label>Item Number</label><input id="si" placeholder="Item Number likhein"><label>Item uthane ki tarikh</label><input id="sd" type="date" value="${today()}">
+<datalist id="dsz">${db.sizes.map(s=>`<option value="${e(s)}">`).join('')}</datalist><datalist id="dcl">${db.colors.map(s=>`<option value="${e(s)}">`).join('')}</datalist>
+<label>Kul Darjan (sirf yahi likhein)</label><input id="sat" type="number" step="any" inputmode="decimal" placeholder="jaise 12" oninput="reSplit()">
+
+<div style="font-size:18px;font-weight:900;margin:10px 0 2px">Rang, 3 Size aur Darjan</div>
+<div id="slines" style="margin-top:6px">${sLineH()}</div><button class="t" onclick="addSLine()">+ Aur Rang</button>
+<div class="lv" id="stot"><span>Kul Darjan<br><b>0</b></span><span style="text-align:right;font-size:16px">Rang: <b style="font-size:22px">0</b> | Size: <b style="font-size:22px">0</b></span></div>
+<button class="g big" onclick="addS()">Sample Save</button></div>
+`}
+function pv(el){const f=el.files[0],i=$('pvi');if(!f){i.style.display='none';return}i.src=URL.createObjectURL(f);i.style.display='block'}
+function sLineH(c,zs,d){zs=zs||[];const z=i=>`<input class="lz" data-sg="z" autocomplete="off" placeholder="Size ${i+1}" value="${e(zs[i]||'')}" oninput="reSplit()">`;return`<div class="sb sgwrap" style="border:1px solid #cbd5e1;border-radius:14px;padding:10px;margin:8px 0;background:#f8fafc"><div style="display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center"><input class="lc" data-sg="c" autocomplete="off" placeholder="Rang" value="${e(c||'')}" oninput="reSplit()"><button class="r" onclick="this.closest('.sb').remove();reSplit()">X</button></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px" class="szg">${z(0)}${z(1)}${z(2)}</div><button class="t" style="margin:6px 0 0;min-height:40px" onclick="addSz(this)">+ Size</button><input class="bd" type="number" step="any" inputmode="decimal" placeholder="Is Rang ke Darjan" value="${d===undefined?'':d}" oninput="sTot()" style="margin-top:6px"></div>`}
+function reSplit(){const T=+$('sat').value||0;const R=[...document.querySelectorAll('#slines .sb')];if(T>0){const A=R.filter(r=>r.querySelector('.lc').value.trim()||[...r.querySelectorAll('.lz')].some(x=>x.value.trim()));const U=Math.round(T*2),n=A.length;R.forEach(r=>{if(!A.includes(r))r.querySelector('.bd').value=''});if(n){const base=Math.floor(U/n),rem=U%n;A.forEach((r,k)=>{r.querySelector('.bd').value=(base+(k<rem?1:0))/2})}}sTot()}
+function addSz(b){const g=b.closest('.sb').querySelector('.szg');const n=g.querySelectorAll('.lz').length+1;g.insertAdjacentHTML('beforeend',`<input class="lz" data-sg="z" autocomplete="off" placeholder="Size ${n}" oninput="reSplit()">`);g.lastElementChild.focus()}
+function addWz(){const g=$('wzg');const n=g.querySelectorAll('.wz').length+1;g.insertAdjacentHTML('beforeend',`<input class="wz" data-sg="z" data-w="1" placeholder="Size ${n}" autocomplete="off" oninput="live()">`);g.lastElementChild.focus()}
+function grpRows(L,cells,tot){let h='',i=0;while(i<L.length){let j=i;while(j<L.length&&String(L[j].c||'').toLowerCase()===String(L[i].c||'').toLowerCase())j++;const G=L.slice(i,j),tr=tot&&G.length>1;for(let k=i;k<j;k++)h+='<tr>'+(k===i?`<td rowspan="${j-i+(tr?1:0)}" style="vertical-align:top;border-right:2px solid var(--gold)"><b>${e(L[i].c||'-')}</b></td>`:'')+cells(L[k],k)+'</tr>';if(tr)h+='<tr style="background:#fff3c4"><td><b>Kul</b></td>'+tot(G)+'</tr>';i=j}return h}
+function addSLine(){$('slines').insertAdjacentHTML('beforeend',sLineH())}
+function sLines(){const out=[];document.querySelectorAll('#slines .sb').forEach(r=>{const c=r.querySelector('.lc').value.trim(),d=fx(r.querySelector('.bd').value),zs=[...r.querySelectorAll('.lz')].map(x=>x.value.trim()).filter(Boolean);if(!(d>0))return;if(!zs.length){out.push({c,z:'',d});return}const U=Math.round(d*2),n=zs.length,base=Math.floor(U/n),rem=U%n;zs.forEach((z,k)=>{const v=(base+(k<rem?1:0))/2;if(v>0)out.push({c,z,d:v})})});return out}
+function sSum(L){return{d:fx(L.reduce((a,l)=>a+l.d,0)),c:new Set(L.map(l=>l.c.toLowerCase()).filter(Boolean)).size,z:new Set(L.map(l=>l.z.toLowerCase()).filter(Boolean)).size}}
+function sTot(){const s=sSum(sLines());$('stot').innerHTML=`<span>Kul Darjan<br><b>${s.d}</b></span><span style="text-align:right;font-size:16px">Rang: <b style="font-size:22px">${s.c}</b> | Size: <b style="font-size:22px">${s.z}</b></span>`}
+async function addS(){let photo='';const f=$('sp').files[0];if(f)photo=await shrink(f);const L=sLines();if(!photo&&!$('si').value.trim()&&!L.length)return toast('Kuch likhein ya tasveer lein');
+const s=sSum(L);db.smp.push({id:uid(),photo,itemNo:$('si').value.trim(),date:$('sd').value,dozen:s.d||'',colors:s.c||'',sizes:s.z||'',lines:L});save();toast('Sample save ho gaya');goF('f-sam')}
+function delS(id){if(confirm('Sample delete karein?')){db.smp=db.smp.filter(x=>x.id!==id);db.samples=(db.samples||[]).filter(x=>x.id!==id);save();draw()}}
+
+function vHisab(){if(!HF){[HF,HT]=weekRange()}
+const rows=db.karigars.map(k=>({k,t:tot(k.id,HF,HT)}));const T=rows.reduce((a,r)=>({p:a.p+r.t.pcs,w:a.w+r.t.wage,a:a.a+r.t.adv}),{p:0,w:0,a:0});
+return`<h2>Hafta Hisaab</h2><div class="card"><div class="two"><div><label>Se</label><input type="date" value="${HF}" onchange="HF=this.value;draw()"></div><div><label>Tak</label><input type="date" value="${HT}" onchange="HT=this.value;draw()"></div></div><button onclick="[HF,HT]=weekRange();draw()">Is hafte (Peer-Itwar)</button><button class="t" onclick="mrange()">Is mahine</button><button class="o" onclick="csvH()">Excel (CSV)</button></div>
+<div class="card w"><table><tr><th>Karigar</th><th>Kul Darjan</th><th>Kul Mazdoori</th><th>Advance</th><th>Baqi</th><th></th></tr>${rows.map(r=>`<tr><td>${e(r.k.name)}</td><td>${r.t.pcs}</td><td>${Rs(r.t.wage)}</td><td>${Rs(r.t.adv)}</td><td><b>${Rs(r.t.baqi)}</b></td><td><button onclick="parchiOpen('${r.k.id}','${HF}','${HT}')">Parchi</button></td></tr>`).join('')}<tr><th>Total</th><th>${fx(T.p)}</th><th>${Rs(T.w)}</th><th>${Rs(T.a)}</th><th>${Rs(T.w-T.a)}</th><th></th></tr></table></div>
+${rows.filter(r=>r.t.pcs).map(r=>{const g={};r.t.w.forEach(w=>{g[w.silai]=g[w.silai]||{p:0,a:0};g[w.silai].p=fx(g[w.silai].p+w.pcs);g[w.silai].a+=w.pcs*w.rate});return`<div class="card"><b>${e(r.k.name)}</b>${Object.entries(g).map(([s,v])=>`<div>${e(s)}: ${v.p} darjan = ${Rs(v.a)}</div>`).join('')}</div>`}).join('')}`}
+function mrange(){const d=new Date();HF=dstr(new Date(d.getFullYear(),d.getMonth(),1));HT=dstr(new Date(d.getFullYear(),d.getMonth()+1,0));draw()}
+
+let PB='khata';function parchiOpen(k,f,t){PB=page;kid=k;HF=f;HT=t;page='parchi';draw();window.scrollTo(0,0)}
+function vParchi(){const k=db.karigars.find(x=>x.id===kid);const t=tot(kid,HF,HT);
+return`<div><button class="x" onclick="go(PB)">&larr; Wapas</button><button class="g" onclick="window.print()">Print / PDF Save</button></div><p></p>
+<div id="pr"><div style="text-align:center">${LOGO(56)}</div><h2 style="text-align:center;margin:0">Raja Thekedar</h2><h3 style="text-align:center">Hafta wari Parchi</h3><p><b>Karigar:</b> ${e(k.name)}<br><b>Tarikh:</b> ${HF||'shuru'} se ${HT||'aaj tak'}</p>
+<table><tr><th>Tarikh</th><th>Item</th><th>Silai</th><th>Size</th><th>Rang</th><th>Darjan</th><th>Rate</th><th>Rakam</th></tr>${[...t.w].sort((a,b)=>a.date.localeCompare(b.date)).map(w=>`<tr><td>${w.date}</td><td>${e(w.item)} ${e(w.itemNo)}</td><td>${e(w.silai)}</td><td>${e(w.size)}</td><td>${e(w.color)}</td><td>${w.pcs}</td><td>${w.rate}</td><td>${fx(w.pcs*w.rate)}</td></tr>`).join('')}<tr><th colspan=5>Kul Darjan</th><th>${t.pcs}</th><th></th><th>${t.wage}</th></tr></table>
+<p><b>Kul Darjan:</b> ${t.pcs}<br><b>Kul Mazdoori:</b> ${Rs(t.wage)}<br><b>Advance (kata hua):</b> ${Rs(t.adv)}<br>${t.pend>0?`<b>Advance abhi nahi kata:</b> ${Rs(t.pend)}<br>`:''}<b style="font-size:18px">Baqi Rakam: ${Rs(t.baqi)}</b></p><p style="margin-top:30px">Dastkhat: ____________</p></div>`}
+
+function vSrch(){return`<h2>Search</h2><input placeholder="Naam ya Item No." value="${e(Q)}" oninput="Q=this.value;sr()" autocomplete="off"><div id="sr"></div>`}
+function sr(){const q=Q.toLowerCase().replace(/\s+/g,' ').trim();
+if(!q){$('sr').innerHTML='';return}
+const ks=db.karigars.filter(k=>String(k.name||'').toLowerCase().replace(/\s+/g,' ').includes(q)).sort((a,b)=>a.name.localeCompare(b.name));
+const ih=itemSearchHtml(Q);$('sr').innerHTML=ih+(ih&&ks.length?'<hr style="border:0;border-top:2px solid var(--bd);margin:18px 0">':'')+(ks.length?ks.map(k=>{const t=tot(k.id);return`<div class="kh"><div class="n">${e(k.name)}</div><div class="m">Mobile: ${e(k.mobile||'-')} | Shuru: ${e(k.start||'-')} | ${t.w.length} kaam</div></div>
+<div class="grid"><div class="st" style="background:#2e2e2e">Kul Darjan<b>${t.pcs}</b></div><div class="st" style="background:#991b1b">Kul Mazdoori<b>${Rs(t.wage)}</b></div><div class="st" style="background:#7f1d1d">Advance (kata hua)<b>${Rs(t.adv)}</b>${t.pend>0?`<small style="font-weight:700">Abhi nahi kata: ${Rs(t.pend)}</small>`:''}</div><div class="st" style="background:#dc2626">Baqi Rakam<b>${Rs(t.baqi)}</b></div></div>
+<div class="card w" style="margin-top:12px"><b>Kaam ki poori list</b><table><tr><th>Tarikh</th><th>Item No.</th><th>Silai</th><th>Size</th><th>Rang</th><th>Darjan</th><th>Rate</th><th>Kul Rakam</th></tr>${[...t.w].sort((a,b)=>b.date.localeCompare(a.date)).map(w=>`<tr><td>${e(w.date)}</td><td>${e(w.itemNo||w.item||'-')}</td><td>${e(w.silai)}</td><td>${e(w.size)}</td><td>${e(w.color)}</td><td>${w.pcs}</td><td>${w.rate}</td><td>${Rs(w.pcs*w.rate)}</td></tr>`).join('')||'<tr><td colspan=8>Koi kaam nahi</td></tr>'}<tr><th colspan=5>Kul Darjan</th><th>${t.pcs}</th><th></th><th>${Rs(t.wage)}</th></tr></table></div>`}).join('<hr style="border:0;border-top:2px solid var(--bd);margin:18px 0">'):(ih?'':'<div class="card">Is naam ya Item No. ka kuch nahi mila.</div>'))}
+
+function vSet(){return`<h2>Settings</h2><div class="card"><b>Darani ka rate (nayi entries ke liye)</b><input id="dr" type="number" step="any" value="${db.rate}"><button class="g" onclick="db.rate=+$('dr').value||14;save();toast('Rate badal gaya');draw()">Rate Save</button><br></div>
+<div class="card"><b>Silai ke naam aur rate</b>${db.silai.map(s=>`<div class="two"><input value="${e(s.name)}" onchange="ren('${s.id}',this.value)"><div style="display:flex"><input type="number" step="any" placeholder="${db.rate}" value="${s.rate??''}" onchange="srt('${s.id}',this.value)"><button class="r" onclick="dsl('${s.id}')">X</button></div></div>`).join('')}<div class="two"><input id="nsn" placeholder="Nayi silai ka naam"><input id="nsr" type="number" placeholder="Rate (optional)"></div><button class="g" onclick="addSl()">Silai Add</button></div>
+<div class="card"><b>Size</b><br>${db.sizes.map((s,i)=>`<span class="chip">${e(s)} <a onclick="db.sizes.splice(${i},1);save();draw()">&#10005;</a></span>`).join('')}<div class="two"><input id="nz" placeholder="Naya size"><button class="g" onclick="addL('sizes','nz')">Add</button></div></div>
+<div class="card"><b>Rang</b><br>${db.colors.map((s,i)=>`<span class="chip">${e(s)} <a onclick="db.colors.splice(${i},1);save();draw()">&#10005;</a></span>`).join('')}<div class="two"><input id="nc" placeholder="Naya rang"><button class="g" onclick="addL('colors','nc')">Add</button></div></div>
+<div class="card"><b>Backup aur Restore</b><br><br><button onclick="bk()">Backup Download</button><button class="o" onclick="$('rf').click()">Backup Restore</button><input type="file" id="rf" accept=".json" style="display:none" onchange="rs(this.files[0])"><button class="t" onclick="csvAll()">Excel (CSV) Download</button>${bkInfo()}</div>`}
+function ren(id,v){db.silai.find(x=>x.id===id).name=v;save()}
+function srt(id,v){db.silai.find(x=>x.id===id).rate=v===''?null:+v;save()}
+function dsl(id){if(confirm('Silai delete karein? (purani entries nahi hategi)')){db.silai=db.silai.filter(x=>x.id!==id);save();draw()}}
+function addSl(){const n=$('nsn').value.trim();if(!n)return;db.silai.push({id:uid(),name:n,rate:$('nsr').value===''?null:+$('nsr').value});save();draw()}
+function addL(l,i){const v=$(i).value.trim();if(v&&!db[l].includes(v)){db[l].push(v);save();draw()}}
+function dl(name,data,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click()}
+function bk(){try{const d=new Date();const pack={app:'raja-thekedar',version:2,createdAt:d.toISOString(),createdText:stamp(d),counts:{karigars:(db.karigars||[]).length,works:(db.works||[]).length,money:(db.money||[]).length},data:db};dl('raja-thekedar-backup-'+today()+'_'+two(d.getHours())+two(d.getMinutes())+'.json',JSON.stringify(pack),'application/json');META.lastBackup=d.toISOString();saveMeta();toast('Backup ban gaya: '+stamp(d));if(page==='set')setTimeout(draw,50)}catch(x){toast('Backup nahi bana! Dobara koshish karein.')}}
+function rs(f){if(!f)return;const r=new FileReader();r.onerror=()=>toast('Backup file padh nahi saka');r.onload=async()=>{try{let d=JSON.parse(r.result),at='';if(d&&d.app==='raja-thekedar'&&d.data&&typeof d.data==='object'){at=d.createdText||'';d=d.data}if(!d||!Array.isArray(d.works)||!Array.isArray(d.karigars))throw 0;if(!confirm('Maujooda data replace ho jayega. Pakka?'))return;if(IDB.ok){try{await idbPut([['pre_restore',JSON.stringify(db)]])}catch(y){}}db=d;fixDb();save();toast('Restore ho gaya'+(at?' (backup: '+at+')':''));draw()}catch(x){toast('Ghalat backup file')}};r.readAsText(f)}
+const cs=a=>a.map(r=>r.map(c=>'"'+String(c==null?'':c).replace(/"/g,'""')+'"').join(',')).join('\n');
+function csvAll(){const a=[['Tarikh','Karigar','Item','Item No','Silai','Size','Rang','Darjan','Rate','Rakam']].concat(db.works.map(w=>[w.date,kn(w.kid),w.item,w.itemNo,w.silai,w.size,w.color,w.pcs,w.rate,w.pcs*w.rate]));a.push([],['Tarikh','Karigar','Qism','Rakam','Note']);db.money.forEach(m=>a.push([m.date,kn(m.kid),m.type==='adv'?'Advance':'Advance (purani ada-egi)',m.amt,m.note]));const g=gt();a.push([],['Hamare Paas Mojood Paise'],['Tarikh','Rakam','Note']);db.cash.forEach(c=>a.push([c.date,c.amt,c.note]));a.push(['Kul Mausool',g.rc],['Kul Advance',g.a],['Mojooda Dastiyab Raqam',g.av],['Baqi Mazdoori (karigaron ko dena)',g.b]);dl('raja-thekedar-'+today()+'.csv','\ufeff'+cs(a),'text/csv')}
+function csvH(){const a=[['Karigar','Se','Tak','Kul Darjan','Mazdoori','Advance','Baqi']].concat(db.karigars.map(k=>{const t=tot(k.id,HF,HT);return[k.name,HF,HT,t.pcs,t.wage,t.adv,t.baqi]}));dl('hafta-hisaab-'+HF+'.csv','\ufeff'+cs(a),'text/csv')}
+
+
+let LAST='',UN=[];
+function undo(){if(!UN.length)return toast('Undo ke liye kuch nahi hai');if(!confirm('Aakhri tabdeeli wapas karein?'))return;db=JSON.parse(UN.pop());LAST=JSON.stringify(db);persist(LAST);toast('Undo ho gaya');draw()}
+function draw(){$('nv').innerHTML=NAV.map(n=>`<button class="${page===n[0]||(page==='khata'&&n[0]==='dash')?'on':''}" onclick="go('${n[0]}')">${n[2]} ${n[1]}</button>`).join('');
+$('nv').style.display=page==='parchi'?'none':'flex';$('nv').classList.remove('open');$('ov').style.display='none';document.body.classList.toggle('np',page==='parchi');
+$('m').innerHTML=({dash:vDash2,khata:vKhata,samp:vSamp,hisab:vHisab,wks:vWks,srch:vSrch,set:vSet,parchi:vParchi})[page]();
+if(page==='khata')live();
+if(page==='srch')sr();if(page==='dash')itemRes()}
+function addK(){const n=$('kn').value.trim();if(!n)return toast('Naam likhein');db.karigars.push({id:uid(),name:n,mobile:$('km').value,start:$('ks').value});save();NK=false;toast('Karigar add ho gaya');draw()}
+function editK(id){const k=db.karigars.find(x=>x.id===id);const n=prompt('Naam',k.name);if(n===null)return;const m=prompt('Mobile',k.mobile||'');if(m===null)return;k.name=n.trim()||k.name;k.mobile=m;save();toast('Tabdeeli save ho gayi');draw()}
+function addM(){const a=+$('ma').value;if(!a||a<=0)return toast('Advance ki rakam likhein');db.money.push({id:uid(),kid,date:$('md').value||today(),type:'adv',amt:a,note:'',cut:false});save();toast('Advance save ho gaya');draw()}
+function kList(){const ks=[...db.karigars].sort((a,b)=>a.name.localeCompare(b.name));const P=['#111111,#333333','#222222,#2e2e2e','#1a1a1a,#2a2a2a','#1c1c1c,#404040'];return ks.length?`<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${ks.map((k,i)=>`<button class="kb" style="background:linear-gradient(135deg,${P[i%4]})" onclick="go('khata','${k.id}')"><span class="av">${e((k.name.trim()[0]||'?').toUpperCase())}</span><span>${e(k.name)}<small>${e(k.mobile||'Mobile nahi')}</small></span><span class="ar">&rsaquo;</span></button>`).join('')}</div>`:'<div class="card">Abhi koi karigar nahi.</div>'}
+var IQ='';
+const itK=x=>String(x||'').trim().toLowerCase();
+function itemTot(q){const k=itK(q);const rows=[];let p=0;db.karigars.forEach(kr=>{const w=db.works.filter(x=>x.kid===kr.id&&!x.wk&&itK(x.itemNo)===k);const c=fx(w.reduce((a,x)=>a+x.pcs,0));if(c){p+=c;rows.push({n:kr.name,c})}});const sv=fx(db.works.filter(x=>x.wk&&itK(x.itemNo)===k).reduce((a,x)=>a+x.pcs,0));return{p:fx(p),rows,sv}}
+function itemRes(){const g=gt();const q=IQ.trim();const c=$('kdc'),b=$('ires');if(!c||!b)return;if(!q){c.innerHTML='Kul Darjan<b>'+g.p+'</b>';b.innerHTML='';return}const r=itemTot(q);c.innerHTML='Kul Darjan (Item '+e(q)+')<b>'+r.p+'</b>';b.innerHTML=r.rows.length?'<table><tr><th>Karigar</th><th>Darjan (Item '+e(q)+')</th></tr>'+r.rows.map(y=>'<tr><td>'+e(y.n)+'</td><td><b>'+y.c+'</b></td></tr>').join('')+'</table>'+(r.sv?'<p style="margin:8px 0 0;color:var(--mu)">Pichhle save kiye hue hafton mein is item ke: <b>'+r.sv+'</b> darjan</p>':''):'<p style="margin:0;color:var(--mu)">Is hafte is Item No. ka koi kaam nahi mila.'+(r.sv?' Save kiye hue hafton mein: <b>'+r.sv+'</b> darjan.':'')+'</p>'}
+function vDash2(){const g=gt(),td=today();const S=(l,v,id)=>`<div class="st"${id?` id="${id}"`:''}>${l}<b>${v}</b></div>`;
+return`<h2>Dashboard</h2><div class="grid">${S('Kul Karigar',g.n)}${S('Kul Darjan',g.p,'kdc')}${S('Total Rakam (Jume ka hisaab)',Rs(g.b))}</div>
+<div class="card" style="margin-top:12px"><b>Item No. se Kul Darjan</b><input id="iq" placeholder="Item No." value="${e(IQ)}" oninput="IQ=this.value;itemRes()" autocomplete="off" style="margin-top:6px"><div id="ires" class="w" style="margin-top:8px"></div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="g big" style="flex:1" onclick="saveWeek()">\u{1F4BE} Save (Hafta)</button><button class="big" style="flex:1" onclick="NK=!NK;draw()">${NK?'Band karein':'+ Naya Karigar'}</button></div>
+${NK?`<div class="card"><b>Naya karigar</b><label>Naam</label><input id="kn"><label>Mobile number</label><input id="km" inputmode="tel"><label>Kaam shuru karne ki tarikh</label><input id="ks" type="date" value="${td}"><button class="g" onclick="addK()">Save Karigar</button></div>`:''}
+<h3 class="sec">Karigar</h3>${kList()}`}
+function wkItems(id){const m={};db.works.filter(x=>x.wk===id).forEach(x=>{const k=String(x.itemNo||'').trim()||'Bina Item No.';m[k]=fx((m[k]||0)+x.pcs)});return Object.keys(m).sort().map(k=>({k,c:m[k]}))}
+function goF(id){FOL=id==='f-sam'?'sam':null;page='wks';draw();window.scrollTo(0,0)}
+function sampleCards(){const L=smList();return`<h3 class="sec">Sample ki list (${L.length})</h3><div>${L.map(x=>`<div class="card" style="padding:12px;margin:0 0 10px"><div style="display:flex;gap:12px;align-items:center">${x.photo?`<img src="${x.photo}" onclick="window.open(this.src)" style="flex:none;width:72px;height:72px;object-fit:cover;border-radius:10px">`:'<div style="flex:none;width:72px;height:72px;display:flex;align-items:center;justify-content:center;background:var(--bg);border-radius:10px;font-size:11px;text-align:center">Tasveer nahi</div>'}<div style="min-width:0;font-size:15px;line-height:1.5">${x.name?`<b>${e(x.name)}</b><br>`:''}Item: <b style="font-size:18px">${e(x.itemNo||'-')}</b><br>Tarikh: ${e(x.date||'-')}<br>Kul <b>${e(x.dozen||'-')}</b> darjan | Rang ${e(x.colors||'-')} | Size ${e(x.sizes||'-')}</div></div>${lineTable(x)}${stockBox(x.itemNo)}<button class="r" style="min-height:38px;padding:6px 14px;font-size:14px" onclick="delS('${x.id}')">Delete</button></div>`).join('')||'<div class="card">Abhi koi sample nahi.</div>'}</div>`}
+let FOL=null;
+function folCard(ic,name,sub,on){return`<div class="card" style="cursor:pointer;display:flex;align-items:center;gap:16px;padding:18px" onclick="${on}"><span style="font-size:46px">${ic}</span><div><div style="font-size:21px;font-weight:900">${name}</div><div style="color:var(--mu);font-size:16px">${sub}</div></div></div>`}
+function folBack(to){return`<button class="o" style="margin-bottom:12px" onclick="FOL=${to?`'${to}'`:'null'};draw()">\u2B05 Wapas</button>`}
+function sampleOne(id){const o=smList;smList=()=>o().filter(x=>x.id===id);try{return sampleCards().replace(/<h3 class="sec">[^<]*<\/h3>/,'')}finally{smList=o}}
+function weekName(x){return'Hafta: '+e(x.from)+' se '+e(x.to)}
+function sampleName(x){return'Item '+e(x.itemNo||'-')+(x.date?' | '+e(x.date):'')}
+function wkTot(id){const r=wkRows(id);return{r,T:r.reduce((a,y)=>({p:a.p+y.pcs,w:a.w+y.wage,a:a.a+y.adv}),{p:0,w:0,a:0})}}
+function wkBtns(id){return`<button class="o" style="margin-top:16px" onclick="undoWeek('${id}')">Wapas dashboard par</button><button class="r" style="margin-top:16px" onclick="delWeek('${id}')">\u{1F5D1}\uFE0F Delete (Hafta)</button>`}
+function wkWorkHtml(id){const it=wkItems(id),H=t=>`<div style="font-size:19px;font-weight:900;margin:18px 0 6px">${t}</div>`;
+const W=db.works.filter(x=>x.wk===id).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+const p=fx(W.reduce((a,x)=>a+x.pcs,0));
+return`<div class="card" style="padding:22px;border:2px solid var(--gold)"><div class="grid" style="gap:12px"><div class="st" style="font-size:16px">Kul Darjan<b style="font-size:30px">${p}</b></div><div class="st" style="font-size:16px">Kul Kaam<b style="font-size:30px">${W.length}</b></div></div>`
++(W.length?H('Kaam ki list')+`<div class="w"><table style="font-size:17px"><tr><th>Tarikh</th><th>Karigar</th><th>Item No.</th><th>Silai</th><th>Size</th><th>Rang</th><th>Darjan</th><th>Rate</th><th>Rakam</th></tr>${W.map(w=>`<tr><td>${e(w.date)}</td><td><b>${e(kn(w.kid))}</b></td><td>${e(w.itemNo||w.item||'-')}</td><td>${e(w.silai)}</td><td>${e(w.size)}</td><td>${e(w.color)}</td><td>${w.pcs}</td><td>${w.rate}</td><td>${Rs(w.pcs*w.rate)}</td></tr>`).join('')}</table></div>`:'<div style="margin-top:12px">Is hafte mein koi kaam nahi.</div>')
++(it.length?H('Item No. ke hisaab se Kul Darjan')+`<div class="w"><table style="font-size:18px"><tr><th>Item No.</th><th>Kul Darjan</th></tr>${it.map(y=>`<tr><td><b>${e(y.k)}</b></td><td>${y.c}</td></tr>`).join('')}</table></div>`:'')
++wkBtns(id)+`</div>`}
+function wkHisabHtml(id){const {r,T}=wkTot(id),H=t=>`<div style="font-size:19px;font-weight:900;margin:18px 0 6px">${t}</div>`,T4=(l,v)=>`<div class="st" style="font-size:16px">${l}<b style="font-size:30px">${v}</b></div>`;
+const M=db.money.filter(x=>x.wk===id).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+return`<div class="card" style="padding:22px;border:2px solid var(--gold)"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">${T4('Kul Darjan',fx(T.p))}${T4('Mazdoori',Rs(T.w))}${T4('Advance',Rs(T.a))}${T4('Baqi (Total)',Rs(T.w-T.a))}</div>`
++H('Karigar ka hisaab')+`<div class="w"><table style="font-size:18px"><tr><th>Karigar</th><th>Kul Darjan</th><th>Mazdoori</th><th>Advance</th><th>Baqi</th></tr>${r.map(y=>`<tr><td><b>${e(y.k.name)}</b></td><td>${y.pcs}</td><td>${Rs(y.wage)}</td><td>${Rs(y.adv)}</td><td><b>${Rs(y.baqi)}</b></td></tr>`).join('')}</table></div>`
++(M.length?H('Advance ka record')+`<div class="w"><table style="font-size:17px"><tr><th>Tarikh</th><th>Karigar</th><th>Rakam</th></tr>${M.map(x=>`<tr><td>${e(x.date)}</td><td><b>${e(kn(x.kid))}</b></td><td>${Rs(x.amt)}</td></tr>`).join('')}</table></div>`:'')
++wkBtns(id)+`</div>`}
+function vWks(){const f=FOL||'';const sorted=()=>[...db.weeks].sort((a,b)=>String(b.from).localeCompare(String(a.from)));
+const none=m=>`<div class="card" style="font-size:18px;padding:22px">${m}</div>`;
+const lists={kaam:{ic:'\u{1F4D2}',t:'Kaam ki List',sub:x=>{const n=db.works.filter(w=>w.wk===x.id),p=fx(n.reduce((a,w)=>a+w.pcs,0));return'Save hua: '+e(x.at)+' | '+n.length+' kaam | Kul Darjan '+p},f:wkWorkHtml},
+hisab:{ic:'\u{1F9FE}',t:'Karigar ka Hisaab',sub:x=>{const {T}=wkTot(x.id);return'Save hua: '+e(x.at)+' | Kul Darjan '+fx(T.p)+' | Baqi '+Rs(T.w-T.a)},f:wkHisabHtml}};
+for(const key of ['kaam','hisab']){const o=lists[key];
+if(f===key)return`<h2>\u{1F4C2} ${o.t}</h2>${folBack('')}`+(db.weeks.length?sorted().map(x=>folCard('\u{1F4C1}',weekName(x),o.sub(x),`FOL='${key}:${x.id}';draw()`)).join(''):none('Abhi koi hafta save nahi hua.'));
+if(f.startsWith(key+':')){const x=db.weeks.find(w=>w.id===f.slice(key.length+1));if(x)return`<h2>\u{1F4C1} ${o.t}</h2><div style="font-size:19px;font-weight:900;margin-bottom:6px">${weekName(x)}</div>${folBack(key)}${o.f(x.id)}`;FOL=key;return vWks()}}
+if(f==='sam'){const L=smList();return`<h2>\u{1F4C2} Sample</h2>${folBack('')}`+(L.length?L.map(x=>folCard('\u{1F4C1}',sampleName(x),'Kitne Darjan: '+e(x.dozen||'-')+' | Rang: '+e(x.colors||'-')+' | Size: '+e(x.sizes||'-'),`FOL='sam:${x.id}';draw()`)).join(''):'<div class="card">Abhi koi sample nahi.</div>')}
+if(f.startsWith('sam:')){const x=smList().find(s=>s.id===f.slice(4));if(x)return`<h2>\u{1F4C1} ${sampleName(x)}</h2>${folBack('sam')}${sampleOne(x.id)}`;FOL='sam';return vWks()}
+return`<h2>Save Folder</h2>${folCard('\u{1F4D2}','Kaam ki List','Har hafte ki kaam ki list alag folder mein | '+db.weeks.length+' folder',"FOL='kaam';draw()")}${folCard('\u{1F9FE}','Karigar ka Hisaab','Har hafte ka karigar hisaab alag folder mein | '+db.weeks.length+' folder',"FOL='hisab';draw()")}${folCard('\u{1F9F5}','Sample','Har sample ka alag folder | '+db.smp.length+' folder',"FOL='sam';draw()")}`}
+function itemSearchHtml(q){const k=String(q||'').trim().toLowerCase();if(!k)return'';const W=db.works.filter(x=>String(x.itemNo||'').trim().toLowerCase()===k||String(x.item||'').trim().toLowerCase()===k);if(!W.length)return'';const by={};W.forEach(w=>{const r=by[w.kid]||(by[w.kid]={t:0,g:{}});r.t=fx(r.t+w.pcs);const c=String(w.color||'').trim()||'-',z=String(w.size||'').trim()||'-',key=c+'\u0001'+z;const g=r.g[key]||(r.g[key]={c,z,p:0});g.p=fx(g.p+w.pcs)});
+const rows=Object.keys(by).map(id=>({k:db.karigars.find(x=>x.id===id)||{name:'?',mobile:''},...by[id]})).sort((x,y)=>x.k.name.localeCompare(y.k.name));const T=fx(rows.reduce((t,r)=>t+r.t,0));
+return`<div class="card" style="border:2px solid var(--gold);padding:18px"><div style="font-size:22px;font-weight:900">Item ${e(String(q).trim())}</div><div style="color:var(--mu);margin-bottom:12px">${rows.length} karigar ne ye item banayi | Kul Darjan <b style="color:var(--tx)">${T}</b></div>${rows.map(r=>`<div class="card" style="margin:0 0 10px;background:var(--bg)"><div style="font-size:20px;font-weight:900;margin-bottom:6px">${e(r.k.name)} <span style="font-size:16px;font-weight:700;color:var(--mu)">${e(r.k.mobile||'')}</span></div><div class="w"><table style="font-size:18px"><tr><th>Rang</th><th>Size</th><th>Darjan</th></tr>${Object.values(r.g).sort((x,y)=>x.c.localeCompare(y.c)||x.z.localeCompare(y.z)).map(g=>`<tr><td>${e(g.c)}</td><td>${e(g.z)}</td><td><b>${g.p}</b></td></tr>`).join('')}<tr><th colspan="2">Kul Darjan</th><th>${r.t}</th></tr></table></div></div>`).join('')}</div>`}
+function stockOf(itemNo){const k=itK(itemNo);if(!k)return null;const L=smList().filter(x=>itK(x.itemNo)===k);if(!L.length)return null;const tot=fx(L.reduce((a,x)=>a+(+x.dozen||0),0));const given=fx(db.works.filter(w=>itK(w.itemNo)===k).reduce((a,w)=>a+w.pcs,0));return{tot,given,left:fx(tot-given)}}
+function cntOf(itemNo){const k=itK(itemNo);if(!k)return null;const L=smList().filter(x=>itK(x.itemNo)===k);if(!L.length)return null;const c=Math.max(0,...L.map(x=>+x.colors||0)),z=Math.max(0,...L.map(x=>+x.sizes||0));if(!c&&!z)return null;const W=db.works.filter(w=>itK(w.itemNo)===k);const g=f=>new Set(W.map(w=>String(w[f]||'').trim().toLowerCase()).filter(Boolean));return{c,z,gc:g('color'),gz:g('size')}}
+function cntUse(cn){const gc=new Set(cn.gc),gz=new Set(cn.gz);wItems().forEach(x=>{if(x.color)gc.add(x.color.toLowerCase());if(x.size)gz.add(x.size.toLowerCase())});return{nc:gc.size,nz:gz.size,oc:cn.c>0&&gc.size>cn.c,oz:cn.z>0&&gz.size>cn.z}}
+function cLines(itemNo){const k=itK(itemNo);if(!k)return null;const m={},ord=[];smList().filter(x=>itK(x.itemNo)===k).forEach(x=>(x.lines||[]).forEach(l=>{const c=String(l.c||'').trim(),key=c.toLowerCase();let o=m[key];if(!o){o=m[key]={c,tot:0,sz:[]};ord.push(key)}o.tot=fx(o.tot+(+l.d||0));const z=String(l.z||'').trim();if(z){const f=o.sz.find(q=>q.z.toLowerCase()===z.toLowerCase());if(f)f.d=fx(f.d+(+l.d||0));else o.sz.push({z,d:fx(+l.d||0)})}}));if(!ord.length)return null;const W=db.works.filter(w=>itK(w.itemNo)===k),single=ord.length===1;return ord.map(key=>{const o=m[key];const given=fx(W.filter(w=>{const wc=String(w.color||'').trim().toLowerCase();return wc===key||(single&&!wc)}).reduce((a,w)=>a+w.pcs,0));return{...o,given,left:fx(o.tot-given)}})}
+const cIdx=(C,col)=>{let c=String(col||'').trim().toLowerCase();if(!c&&C.length===1)c=C[0].c.toLowerCase();return C.findIndex(o=>o.c.toLowerCase()===c)};
+function itLines(itemNo){const k=itK(itemNo);if(!k)return null;const m={};let any=false;
+smList().filter(x=>itK(x.itemNo)===k).forEach(x=>(x.lines||[]).forEach(l=>{any=true;const c=String(l.c||'').trim(),z=String(l.z||'').trim(),key=c.toLowerCase()+'\u0001'+z.toLowerCase();const o=m[key]||(m[key]={c,z,tot:0});o.tot=fx(o.tot+(+l.d||0))}));
+if(!any)return null;const W=db.works.filter(w=>itK(w.itemNo)===k);
+const ord=[];Object.values(m).forEach(o=>{const k=o.c.toLowerCase();if(!ord.includes(k))ord.push(k)});return Object.values(m).sort((x,y)=>ord.indexOf(x.c.toLowerCase())-ord.indexOf(y.c.toLowerCase())).map(o=>{const given=fx(W.filter(w=>String(w.color||'').trim().toLowerCase()===o.c.toLowerCase()&&String(w.size||'').trim().toLowerCase()===o.z.toLowerCase()).reduce((a,w)=>a+w.pcs,0));return{...o,given,left:fx(o.tot-given)}})}
+function lineTable(x){if(!x.lines||!x.lines.length)return'';const C=cLines(x.itemNo)||(()=>{const m={};x.lines.forEach(l=>{const k=String(l.c||'').toLowerCase();const o=m[k]||(m[k]={c:l.c,tot:0,given:0,sz:[]});o.tot=fx(o.tot+l.d);if(l.z)o.sz.push({z:l.z,d:l.d})});return Object.values(m).map(o=>({...o,left:o.tot}))})();return`<div class="w" style="margin:8px 0"><table style="font-size:14px"><tr><th>Rang</th><th>Aaye</th><th>Diye</th><th>Bacha</th></tr>${C.map(o=>`<tr><td><b>${e(o.c||'-')}</b>${o.sz.length?`<div style="font-size:12px;font-weight:600;color:var(--mu)">${o.sz.map(q=>e(q.z)+' '+q.d).join(' | ')}</div>`:''}</td><td>${o.tot}</td><td>${o.given}</td><td><b style="color:${o.left>0?'var(--g)':'var(--r)'}">${o.left}</b></td></tr>`).join('')}</table></div>`}
+function stockLine(p){const wn=$('wn');if(!wn||!wn.value.trim())return'';const L=itLines(wn.value);
+if(L){const C=cLines(wn.value);const need={};let miss=0;wItems().forEach(x=>{const q=cIdx(C,x.color);if(q<0){miss++;return}need[q]=fx((need[q]||0)+x.pcs)});
+const over=C.some((o,i)=>(need[i]||0)>o.left);const wcv=(($('wc')||{}).value||'').trim().toLowerCase();let CF=C.map((o,i)=>({...o,_i:i}));if(wcv){const f=CF.filter(o=>o.c.toLowerCase()===wcv);if(f.length)CF=f}
+return`<div class="card w" style="margin:8px 0;padding:10px;border:2px solid ${over?'var(--r)':'var(--gold)'}"><b style="font-size:15px">Sample ke hisaab se bacha hua</b><table style="font-size:15px;margin-top:6px"><tr><th>Rang</th><th>Aaye</th><th>Bacha</th></tr>${CF.map(o=>{const b=fx(o.left-(need[o._i]||0));return`<tr><td><b>${e(o.c||'-')}</b>${o.sz.length?`<div style="font-size:12px;font-weight:600;color:var(--mu)">${o.sz.map(q=>e(q.z)).join(', ')}</div>`:''}</td><td>${o.tot}</td><td><b style="color:${b<0?'var(--r)':b>0?'var(--g)':'var(--tx)'}">${b}</b></td></tr>`}).join('')}</table>${miss?'<div style="color:var(--r);margin-top:6px">Rang chunein (sample wala).</div>':''}${over?'<div style="color:var(--r);margin-top:6px"><b>Itna dena mumkin nahi! Bacha hua darjan se zyada hai.</b></div>':''}</div>`}
+const st=stockOf(wn.value);if(!st)return'<div class="card" style="margin:8px 0;font-size:16px">Is Item No. ka Sample save nahi hai, isliye abhi koi limit nahi.</div>';const cn=cntOf(wn.value),u=cn?cntUse(cn):null;const over=p>st.left||(u&&(u.oc||u.oz));const cz=cn?`<br>Rang: sample mein <b>${cn.c}</b>, aap de rahe <b style="color:${u.oc?'var(--r)':'var(--g)'}">${u.nc}</b><br>Size: sample mein <b>${cn.z}</b>, aap de rahe <b style="color:${u.oz?'var(--r)':'var(--g)'}">${u.nz}</b>${u.oc?'<br><b style="color:var(--r)">Rang sample se zyada ho gaye!</b>':''}${u.oz?'<br><b style="color:var(--r)">Size sample se zyada ho gaye!</b>':''}`:'';return`<div class="card" style="margin:8px 0;font-size:18px;border:2px solid ${over?'var(--r)':'var(--gold)'}">Sample mein aaya: <b>${st.tot}</b> darjan<br>Pehle diye: <b>${st.given}</b> darjan<br>Abhi bacha: <b style="color:${st.left>0?'var(--g)':'var(--r)'}">${st.left}</b> darjan${cz}${p>st.left?'<br><b style="color:var(--r)">Itna dena mumkin nahi! Bacha hua '+st.left+' darjan se zyada hai.</b>':''}</div>`}
+function stockBox(itemNo){const st=stockOf(itemNo);if(!st)return'';return`<div style="margin:8px 0;padding:6px 10px;border-radius:10px;background:var(--bg);font-size:14px">Karigaron ko diye: <b>${st.given}</b> | Bacha: <b style="color:${st.left>0?'var(--g)':'var(--r)'}">${st.left}</b> darjan</div>`}
+function delWeek(id){const w=db.weeks.find(x=>x.id===id);if(!w)return;if(!confirm('Hafta '+w.from+' se '+w.to+' ka poora hisaab (kaam aur advance) hamesha ke liye delete ho jayega. Pakka delete karein?'))return;db.works=db.works.filter(x=>x.wk!==id);db.money=db.money.filter(x=>x.wk!==id);db.weeks=db.weeks.filter(x=>x.id!==id);save();toast('Hafta delete ho gaya');draw()}
+function sgNames(inp){const k=inp.dataset.sg;let a;if(inp.dataset.w){const L=itLines(($('wn')||{}).value||'');if(L){if(k==='c')a=L.map(o=>o.c);else{const c=(($('wc')||{}).value||'').trim().toLowerCase();const f=L.filter(o=>!c||String(o.c||'').toLowerCase()===c);a=(f.length?f:L).map(o=>o.z)}}}if(!a)a=k==='c'?db.colors:db.sizes;return[...new Set(a.filter(Boolean))]}
+function sgHide(){const b=document.getElementById('sgbox');if(b)b.remove()}
+function sgShow(inp){sgHide();const q=inp.value.trim().toLowerCase();const a=sgNames(inp).filter(n=>!q||String(n).toLowerCase().includes(q));if(!a.length)return;const w=inp.closest('.sgwrap')||inp.parentNode;const b=document.createElement('div');b.id='sgbox';b.style.cssText='display:flex;flex-wrap:wrap;gap:6px;margin:6px 0';b.innerHTML=a.map(n=>`<span class="chip" data-v="${e(n)}" style="font-size:17px;padding:9px 15px;cursor:pointer;background:#e0ecff;border-color:#93b4f5;color:#1e293b">${e(n)}</span>`).join('');b.addEventListener('click',ev=>{const t=ev.target.closest('[data-v]');if(!t)return;inp.value=t.dataset.v;inp.dispatchEvent(new Event('input',{bubbles:true}));sgHide();if(inp.dataset.sg==='z'){const nx=[...w.querySelectorAll('[data-sg="z"]')].find(x=>!x.value.trim());if(nx)nx.focus()}});w.after(b)}
+document.addEventListener('focusin',ev=>{const t=ev.target;if(t.dataset&&t.dataset.sg)sgShow(t)});
+document.addEventListener('input',ev=>{const t=ev.target;if(t.dataset&&t.dataset.sg&&document.activeElement===t)sgShow(t)});
+document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if(!(a&&a.dataset&&a.dataset.sg))sgHide()},400));
+$('hlogo').innerHTML=LOGO(34);boot();
+
+</script></body></html>
