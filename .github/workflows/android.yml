@@ -1,9 +1,10 @@
 
+
 name: Raja Thekedar APK Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
   workflow_dispatch:
 
 jobs:
@@ -14,13 +15,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Java 17
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync Capacitor
+        run: npx cap sync android
+
+      - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: "17"
 
-      - name: Build Android APK
+      - name: Build APK
         run: |
           chmod +x android/gradlew
           cd android
@@ -31,4 +43,3 @@ jobs:
         with:
           name: Raja-Thekedar-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
-
