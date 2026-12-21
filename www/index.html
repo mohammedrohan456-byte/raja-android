@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Raja Thekedar</title>
 <meta name="theme-color" content="#111111">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23111111%22/%3E%3Cpath%20d%3D%22M14%2050%20L27%2026%20L40%2038%20L50%2018%20L60%2038%20L73%2026%20L86%2050%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3Cline%20x1%3D%2224%22%20y1%3D%2258%22%20x2%3D%2276%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%2258%22%20x2%3D%2224%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23111111%22/%3E%3Cpath%20d%3D%22M14%2050%20L27%2026%20L40%2038%20L50%2018%20L60%2038%20L73%2026%20L86%2050%20Z%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3Cline%20x1%3D%2224%22%20y1%3D%2258%22%20x2%3D%2276%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2276%22%20y1%3D%2258%22%20x2%3D%2224%22%20y2%3D%2282%22%20stroke%3D%22%23ef4444%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#efefef;--cd:#fff;--tx:#111111;--mu:#666666;--bd:#dcdcdc;--p:#111111;--gold:#ef4444;--g:#16a34a;--r:#c62828;--o:#b91c1c;--t:#2e2e2e;box-sizing:border-box}
@@ -187,8 +187,28 @@ svg circle[fill="#ef4444"]{fill:#2563eb}
 
 @media(max-width:600px){header{gap:6px;padding-left:8px;padding-right:8px}header .lg{min-width:0;gap:6px;font-size:16px}header .lg>span{min-width:0}header button{flex:none;font-size:20px;padding:6px 9px}
 .two{grid-template-columns:repeat(2,minmax(0,1fr))}.two>*{min-width:0}.two input{padding-left:6px!important;padding-right:4px!important}#pr{padding:6px}#pr table{font-size:10.5px}#pr th,#pr td{padding:5px 2px!important;white-space:normal;overflow-wrap:anywhere;font-size:10.5px}}
+
+/* Raja Thekedar app keyboard and pattern lock */
+#rt-keyboard{position:fixed;left:0;right:0;bottom:0;z-index:80;background:#171717;border-top:2px solid #d6a52d;padding:8px 5px calc(8px + env(safe-area-inset-bottom,0px));display:none;box-shadow:0 -8px 25px rgba(0,0,0,.25);touch-action:manipulation}
+#rt-keyboard .rt-row{display:flex;justify-content:center;gap:4px;margin:4px 0}
+#rt-keyboard button{flex:1;min-width:0;min-height:42px;margin:0;padding:5px 2px;border-radius:7px;background:#333!important;color:#fff!important;border:1px solid #555;font-size:17px;box-shadow:none!important}
+#rt-keyboard button.rt-wide{flex:1.55;background:#555!important;font-size:13px}
+#rt-keyboard button.rt-space{flex:5}
+#rt-keyboard button.rt-done{background:#c99825!important;color:#111!important;font-weight:900}
+#rt-lock{position:fixed;inset:0;z-index:1000;background:linear-gradient(145deg,#080808,#242424);color:#fff;display:flex;align-items:center;justify-content:center;padding:22px;touch-action:pan-y}
+#rt-lock .rt-lock-card{width:min(100%,390px);text-align:center;background:#171717;border:1px solid #b98a24;border-radius:24px;padding:24px 18px;box-shadow:0 16px 50px #0008}
+#rt-lock img{width:88px;height:88px;object-fit:cover;border-radius:18px;border:2px solid #d6a52d}
+#rt-lock h2{color:#f2c75c;margin:14px 0 6px;font-size:24px}
+#rt-lock p{color:#ddd;font-size:15px;font-weight:500;margin:6px 0 16px}
+#rt-pattern{width:270px;height:270px;max-width:100%;margin:12px auto;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);touch-action:none;user-select:none}
+#rt-pattern button{width:58px;height:58px;min-height:58px;padding:0;margin:auto;border-radius:50%;background:#333!important;border:2px solid #b98a24;color:#fff;font-size:18px;box-shadow:none!important;touch-action:none}
+#rt-pattern button.active{background:#e4b83f!important;color:#111!important;border-color:#fff;transform:scale(1.08)}
+#rt-lock .rt-lock-action{background:#d6a52d!important;color:#111!important;width:100%;margin:8px 0 0;font-weight:900}
+#rt-lock-status{min-height:24px;color:#f2c75c;font-size:14px}
+body.rt-key-open{padding-bottom:280px}
+
 </style></head><body><svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fecaca"/><stop offset="50%" stop-color="#ef4444"/><stop offset="100%" stop-color="#991b1b"/></linearGradient></defs></svg>
-<header><button id="mb" onclick="tm()">&#9776;</button><span class="lg"><span id="hlogo" style="display:flex"></span><span>Raja Thekedar</span></span><button onclick="go('srch')" title="Search">&#128269;</button><button onclick="undo()" title="Undo">&#8630;</button></header>
+<header><button id="mb" onclick="tm()">&#9776;</button><span class="lg"><span id="hlogo" style="display:flex"><img src="logo.png" alt="Raja Thekedar" style="width:34px;height:34px;object-fit:cover;border-radius:8px"></span><span>Raja Thekedar</span></span><button onclick="go('srch')" title="Search">&#128269;</button><button onclick="undo()" title="Undo">&#8630;</button></header>
 <div id="ov" onclick="tm()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:15"></div>
 <div id="toast"></div><main id="m"></main>
 <nav id="nv"></nav>
@@ -462,6 +482,66 @@ function sgShow(inp){sgHide();const q=inp.value.trim().toLowerCase();const a=sgN
 document.addEventListener('focusin',ev=>{const t=ev.target;if(t.dataset&&t.dataset.sg)sgShow(t)});
 document.addEventListener('input',ev=>{const t=ev.target;if(t.dataset&&t.dataset.sg&&document.activeElement===t)sgShow(t)});
 document.addEventListener('focusout',()=>setTimeout(()=>{const a=document.activeElement;if(!(a&&a.dataset&&a.dataset.sg))sgHide()},400));
-$('hlogo').innerHTML=LOGO(34);boot();
+
+/* ===== First-run pattern lock (separate from business data storage) ===== */
+const RT_PATTERN_KEY='rt_pattern_hash_v1';
+let rtPatternMode='check',rtPatternFirst='',rtPattern=[];
+function rtHash(v){let h=2166136261;for(let i=0;i<v.length;i++){h^=v.charCodeAt(i);h=Math.imul(h,16777619)}return 'rt1-'+(h>>>0).toString(16)}
+function rtLockInit(){
+ const saved=localStorage.getItem(RT_PATTERN_KEY);
+ rtPatternMode=saved?'check':'create';
+ const title=saved?'Pattern Password':'Naya Pattern Banayein';
+ const desc=saved?'Apna pattern banakar app kholein.':'9 dots mein kam az kam 4 dots mila kar apna pattern banayein. Phir dobara confirm karein.';
+ const el=document.createElement('section');el.id='rt-lock';
+ el.innerHTML=`<div class="rt-lock-card"><img src="logo.png" alt="Raja Thekedar"><h2>${title}</h2><p id="rt-lock-desc">${desc}</p><div id="rt-pattern">${Array.from({length:9},(_,i)=>`<button type="button" data-dot="${i}" aria-label="Dot ${i+1}"></button>`).join('')}</div><div id="rt-lock-status">Pattern draw karein</div><button class="rt-lock-action" id="rt-lock-clear" type="button">Dobara banayein</button></div>`;
+ document.body.appendChild(el);
+ const board=document.getElementById('rt-pattern');let drawing=false;
+ const add=(i)=>{if(!rtPattern.includes(i)){rtPattern.push(i);board.querySelector(`[data-dot="${i}"]`).classList.add('active')}};
+ board.addEventListener('pointerdown',ev=>{const d=ev.target.closest('[data-dot]');if(!d)return;ev.preventDefault();rtPattern=[];board.querySelectorAll('button').forEach(b=>b.classList.remove('active'));drawing=true;add(+d.dataset.dot);board.setPointerCapture?.(ev.pointerId)});
+ board.addEventListener('pointermove',ev=>{if(!drawing)return;const d=document.elementFromPoint(ev.clientX,ev.clientY)?.closest?.('[data-dot]');if(d&&board.contains(d))add(+d.dataset.dot)});
+ board.addEventListener('pointerup',()=>{if(!drawing)return;drawing=false;rtPatternFinish()});
+ board.addEventListener('pointercancel',()=>{drawing=false});
+ document.getElementById('rt-lock-clear').onclick=()=>{rtPattern=[];board.querySelectorAll('button').forEach(b=>b.classList.remove('active'));document.getElementById('rt-lock-status').textContent='Dobara pattern banayein'};
+}
+function rtPatternFinish(){
+ const status=document.getElementById('rt-lock-status');const pattern=rtPattern.join('-');
+ if(rtPattern.length<4){status.textContent='Kam az kam 4 dots chunein';rtPattern=[];document.querySelectorAll('#rt-pattern button').forEach(b=>b.classList.remove('active'));return}
+ if(rtPatternMode==='create'){rtPatternFirst=pattern;rtPatternMode='confirm';status.textContent='Ab wahi pattern dobara banayein';document.getElementById('rt-lock-desc').textContent='Confirm karne ke liye bilkul wahi pattern dobara banayein.';rtPattern=[];document.querySelectorAll('#rt-pattern button').forEach(b=>b.classList.remove('active'));return}
+ if(rtPatternMode==='confirm'){
+  if(pattern!==rtPatternFirst){status.textContent='Pattern match nahi hua. Dobara try karein.';rtPatternMode='create';rtPatternFirst='';document.getElementById('rt-lock-desc').textContent='Naya pattern banayein; kam az kam 4 dots.'}
+  else{localStorage.setItem(RT_PATTERN_KEY,rtHash(pattern));rtUnlock()}
+ }else{
+  if(rtHash(pattern)===localStorage.getItem(RT_PATTERN_KEY))rtUnlock();else status.textContent='Ghalat pattern. Dobara koshish karein.';
+ }
+ rtPattern=[];document.querySelectorAll('#rt-pattern button').forEach(b=>b.classList.remove('active'));
+}
+function rtUnlock(){const el=document.getElementById('rt-lock');if(el)el.remove();boot()}
+
+/* ===== In-app typing keyboard: prevents the Android system keyboard for text fields ===== */
+let rtActiveInput=null,rtShift=false;
+function rtKeyboardBuild(){
+ if(document.getElementById('rt-keyboard'))return;
+ const k=document.createElement('div');k.id='rt-keyboard';
+ const rows=[['1','2','3','4','5','6','7','8','9','0'],['q','w','e','r','t','y','u','i','o','p'],['a','s','d','f','g','h','j','k','l'],['SHIFT','z','x','c','v','b','n','m','BACK']];
+ k.innerHTML=rows.map((r,ri)=>`<div class="rt-row">${r.map(x=>`<button type="button" data-key="${x}" class="${x==='SHIFT'||x==='BACK'?'rt-wide':''}">${x==='BACK'?'⌫':x==='SHIFT'?'⇧':x}</button>`).join('')}</div>`).join('')+`<div class="rt-row"><button type="button" data-key="," >,</button><button type="button" data-key="-">-</button><button type="button" data-key="SPACE" class="rt-space">Space</button><button type="button" data-key=".">.</button><button type="button" data-key="DONE" class="rt-wide rt-done">Done</button></div>`;
+ k.addEventListener('pointerdown',ev=>ev.preventDefault());
+ k.addEventListener('click',ev=>{const b=ev.target.closest('[data-key]');if(!b||!rtActiveInput)return;const key=b.dataset.key;const el=rtActiveInput;el.focus({preventScroll:true});let start=el.selectionStart??el.value.length,end=el.selectionEnd??el.value.length,val=el.value||'';
+  if(key==='DONE'){rtKeyboardHide(true);return}
+  if(key==='SHIFT'){rtShift=!rtShift;k.querySelector('[data-key="SHIFT"]').style.background=rtShift?'#b98a24':'#555';return}
+  if(key==='BACK'){if(start===end&&start>0)start--;val=val.slice(0,start)+val.slice(end)}
+  else{let ch=key==='SPACE'?' ':key;if(rtShift)ch=ch.toUpperCase();val=val.slice(0,start)+ch+val.slice(end);start+=ch.length;end=start;rtShift=false;k.querySelector('[data-key="SHIFT"]').style.background='#555'}
+  el.value=val;try{el.setSelectionRange(start,end)}catch(x){}el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));
+ });
+ document.body.appendChild(k);
+}
+function rtKeyboardHide(blur){const k=document.getElementById('rt-keyboard');if(k)k.style.display='none';document.body.classList.remove('rt-key-open');if(blur&&rtActiveInput){const a=rtActiveInput;rtActiveInput=null;a.blur()}}
+document.addEventListener('focusin',ev=>{const el=ev.target;if(!(el instanceof HTMLInputElement||el instanceof HTMLTextAreaElement))return;const type=(el.type||'text').toLowerCase();if(['date','time','datetime-local','month','week','file','color','range','checkbox','radio','button','submit','reset','hidden'].includes(type)||el.dataset.nativeKeyboard==='true')return;
+ rtKeyboardBuild();rtActiveInput=el;el.readOnly=true;el.inputMode='none';const k=document.getElementById('rt-keyboard');k.style.display='block';document.body.classList.add('rt-key-open');
+});
+document.addEventListener('focusout',ev=>{if(ev.target===rtActiveInput)setTimeout(()=>{if(!document.getElementById('rt-keyboard')?.matches(':hover'))rtKeyboardHide(false)},180)});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&rtActiveInput){ev.preventDefault();rtKeyboardHide(true)}});
+$('hlogo').innerHTML='<img src="logo.png" alt="Raja Thekedar" style="width:34px;height:34px;object-fit:cover;border-radius:8px">';
+rtLockInit();
+
 
 </script></body></html>
